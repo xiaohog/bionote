@@ -18,116 +18,110 @@ export const getStaticProps: GetStaticProps = async (ctx) => {
 export default function Resume() {
     return (
         <Layout>
-            <div className="bg-white/[.99] h-screen w-[868px] overflow-y-scroll resume__center--main">
-                <header className="bg-resume-blue h-[100px] flex items-end pl-5 pb-3">
-                    <div className="text-2xl font-semibold text-white">
-                        <Trans>
-                            MY RESUME
-                        </Trans>
-                    </div>
-                </header>
-                <header className="pl-5 pr-5 flex items-center h-[80px]">
-                    <h2 className="text-4xl font-normal pr-5">
+            <div className="w-full max-w-[794px] mx-auto bg-white shadow-md resume__center--main">
+                <header className="bg-resume-blue h-2 w-full" />
+                <header className="px-14 pt-6 pb-4">
+                    <h2 className="text-[26px] font-semibold tracking-wide text-gray-900">
                         <Trans>
                             XINHONG WANG
                         </Trans>
                     </h2>
-                    <span className="text-2xl font-normal">
+                    <p className="text-sm text-gray-600 mt-1">
                         <Trans>
                             Job Intention: Front-end Development / AI Application Development
                         </Trans>
-                    </span>
+                    </p>
                 </header>
 
-                <nav className="pl-5 pr-5 grid grid-cols-3 text-base font-light">
-                    <section className="flex items-center pb-3">
+                <nav className="px-14 grid grid-cols-2 gap-x-10 gap-y-2 text-sm leading-6 pb-4 border-b border-gray-200">
+                    <section className="flex items-center">
                         <Image className="resume__img--navnormal" src={imageSrc('birthdayImage')} alt="birth"/>
-                        <span className="ml-3">
+                        <span className="ml-2 w-[150px] shrink-0 text-gray-500">
                             <Trans>Birthday:</Trans>
                         </span>
-                        <span className="ml-3">1994.10.24</span>
+                        <span className="font-medium text-gray-900">1994.10.24</span>
                     </section>
-                    <section className="flex items-center pb-3">
+                    <section className="flex items-center">
                         <Image className="resume__img--navnormal" src={imageSrc('addressImage')} alt="address"/>
-                        <span className="ml-3">
+                        <span className="ml-2 w-[150px] shrink-0 text-gray-500">
                             <Trans>Current Residence:</Trans>
                         </span>
-                        <span className="ml-3">
+                        <span className="font-medium text-gray-900">
                             <Trans>Beijing</Trans>
                         </span>
                     </section>
-                    <section className="flex items-center pb-3">
+                    <section className="flex items-center">
                         <Image className="resume__img--navnormal" src={imageSrc('phoneImage')} alt="phone"/>
-                        <span className="ml-3">
+                        <span className="ml-2 w-[150px] shrink-0 text-gray-500">
                             <Trans>Phone:</Trans>
                         </span>
-                        <span className="ml-3">17612200673</span>
+                        <span className="font-medium text-gray-900">17612200673</span>
                     </section>
-                    <section className="flex items-center pb-3">
+                    <section className="flex items-center">
                         <Image className="resume__img--navnormal" src={imageSrc('emailImage')} alt="email"/>
-                        <span className="ml-3">
+                        <span className="ml-2 w-[150px] shrink-0 text-gray-500">
                             <Trans>Email:</Trans>
                         </span>
-                        <span className="ml-3">2522202958@qq.com</span>
+                        <span className="font-medium text-gray-900">2522202958@qq.com</span>
                     </section>
-                    <section className="flex items-center pb-3 col-span-2">
+                    <section className="flex items-center">
                         <Image className="resume__img--navnormal" src={imageSrc('salaryImage')} alt="salary"/>
-                        <span className="ml-3">
+                        <span className="ml-2 w-[150px] shrink-0 text-gray-500">
                             <Trans>Expected Salary:</Trans>
                         </span>
-                        <span className="ml-3">
+                        <span className="font-medium text-gray-900">
                             <Trans>Negotiable</Trans>
                         </span>
                     </section>
                 </nav>
-                <main className="pl-5 pr-5">
-                    <article>
+                <main className="px-14">
+                    <article className="mb-8">
                         <div className="resume__title">
                             <Trans>Educational Background</Trans>
                         </div>
                         <div className="resume__content">
-                            <div className="flex text-base font-medium font-sans">
-                                <div className="col-span-1.5 mr-10">2017.09-2019.06</div>
-                                <div className="col-span-1.5 mr-10"><Trans>Nankai University</Trans></div>
-                                <div className="col-span-2 mr-10"><Trans>Major: Computer Technology</Trans></div>
+                            <div className="grid grid-cols-[140px_minmax(0,1.2fr)_minmax(0,1.4fr)_150px] gap-x-6 text-sm leading-6 text-gray-800">
+                                <div>2017.09-2019.06</div>
+                                <div className="font-medium text-gray-900"><Trans>Nankai University</Trans></div>
+                                <div><Trans>Major: Computer Technology</Trans></div>
                                 <div><Trans>Education: Master&apos;s Degree</Trans></div>
                             </div>
-                            <div className="flex text-base font-medium font-sans">
-                                <div className="col-span-1.5 mr-10">2013.09-2017.06</div>
-                                <div className="col-span-1.5 mr-10"><Trans>Liaoning Technical University</Trans></div>
-                                <div className="col-span-2 mr-10"><Trans>Major: Software Engineering</Trans></div>
+                            <div className="grid grid-cols-[140px_minmax(0,1.2fr)_minmax(0,1.4fr)_150px] gap-x-6 text-sm leading-6 text-gray-800 mt-1.5">
+                                <div>2013.09-2017.06</div>
+                                <div className="font-medium text-gray-900"><Trans>Liaoning Technical University</Trans></div>
+                                <div><Trans>Major: Software Engineering</Trans></div>
                                 <div><Trans>Education: Bachelor&apos;s Degree</Trans></div>
                             </div>
                         </div>
                     </article>
-                    <article>
+                    <article className="mb-8">
                         <div className="resume__title">
                             <Trans>Professional Skills</Trans>
                         </div>
-                        <div className="resume__content">
-                            <div className="text-sm font-semibold font-serif">
+                        <div className="resume__content text-sm leading-6 text-gray-800 space-y-1.5">
+                            <div>
                                 <Trans>1. Proficient in front-end frameworks and languages such as Vue, React, JavaScript, and ES6+.</Trans>
                             </div>
-                            <div className="text-sm font-semibold font-serif mt-2">
+                            <div>
                                 <Trans>2. Proficient in front-end server-side rendering frameworks such as Next.js, Remix, and Nuxt.</Trans>
                             </div>
-                            <div className="text-sm font-semibold font-serif mt-2">
+                            <div>
                                 <Trans>3. Proficient in bundling tools such as Webpack, Vite, and Rspack, and in build optimization.</Trans>
                             </div>
-                            <div className="text-sm font-semibold font-serif mt-2">
+                            <div>
                                 <Trans>4. Proficient in using tools such as Git, TAPD, and Jenkins for version control and project release.</Trans>
                             </div>
-                            <div className="text-sm font-semibold font-serif mt-2">
+                            <div>
                                 <Trans>5. Capable of Python back-end and LLM application development; familiar with Function Calling, Agent orchestration, WebSocket communication, process daemons and log monitoring; able to independently complete the architecture design and engineering implementation of AI tools.</Trans>
                             </div>
                         </div>
                     </article>
-                    <article>
+                    <article className="mb-8">
                         <div className="resume__title">
                             <Trans>Project Experience</Trans>
                         </div>
                         <div className="resume__content">
-                            <div className="text-sm font-medium font-sans mb-2">
+                            <div className="text-sm text-gray-500 mb-2">
                                 <Trans>Note: (sorted from most recent)</Trans>
                             </div>
                             <div className="resume__pro--item">
@@ -222,126 +216,126 @@ export default function Resume() {
                             </div>
                         </div>
                     </article>
-                    <article>
+                    <article className="mb-8">
                         <div className="resume__title">
                             <Trans>Work and Internship Experience</Trans>
                         </div>
                         <div className="resume__content">
                             <div className="resume__exper--item">
-                                <div className="resume__exper--title text-base font-medium font-sans">
-                                    <span>
+                                <div className="resume__exper--title text-sm">
+                                    <span className="w-[150px] shrink-0 text-gray-500">
                                         <Trans>
                                             2025.03 - Present
                                         </Trans>
                                     </span>
-                                    <span className="ml-4">
+                                    <span className="font-medium text-gray-900">
                                         <Trans>Standard Chartered Global Business Services Co., Ltd.</Trans>
                                     </span>
                                 </div>
-                                <div className="resume__exper--content text-sm font-medium font-sans">
+                                <div className="resume__exper--content text-sm leading-6">
                                     <Trans>Responsible for the development of the Service Bench public platform component library and basic project maintenance, developing Web Component components based on the Lit framework, serving the entire group&apos;s Plugin team; meanwhile, as one of the core developers, participated in the enterprise MCP toolchain project (SC Node MCP, see the &apos;Project Experience&apos; section).</Trans>
                                 </div>
                             </div>
                             <div className="resume__exper--item">
-                                <div className="resume__exper--title text-base font-medium font-sans">
-                                    <span>
+                                <div className="resume__exper--title text-sm">
+                                    <span className="w-[150px] shrink-0 text-gray-500">
                                         2023.12 - 2025.02
                                     </span>
-                                    <span className="ml-4">
+                                    <span className="font-medium text-gray-900">
                                         <Trans>Shenzhen New Land Securities Investment Consulting Co., Ltd.</Trans>
                                     </span>
                                 </div>
-                                <div className="resume__exper--content text-sm font-medium font-sans">
+                                <div className="resume__exper--content text-sm leading-6">
                                     <Trans>Responsible for the development and maintenance of the company&apos;s fund department Yinglibao App (Vue, React), and participated in the development of JRJ AI department related businesses.</Trans>
                                 </div>
                             </div>
                             <div className="resume__exper--item">
-                                <div className="resume__exper--title text-base font-medium font-sans">
-                                    <span>
+                                <div className="resume__exper--title text-sm">
+                                    <span className="w-[150px] shrink-0 text-gray-500">
                                         2021.10 - 2023.11
                                     </span>
-                                    <span className="ml-4">
+                                    <span className="font-medium text-gray-900">
                                         <Trans>Kyushu Securities Co., Ltd.</Trans>
                                     </span>
                                 </div>
-                                <div className="resume__exper--content text-sm font-medium font-sans">
+                                <div className="resume__exper--content text-sm leading-6">
                                     <Trans>Responsible for the development and maintenance of the company&apos;s Investment Master related front-end projects, PC project (React) template building, backend project (NestJS) framework building, and Uniapp Mini Program development.</Trans>
                                 </div>
                             </div>
                             <div className="resume__exper--item">
-                                <div className="resume__exper--title text-base font-medium font-sans">
-                                    <span>
+                                <div className="resume__exper--title text-sm">
+                                    <span className="w-[150px] shrink-0 text-gray-500">
                                         2020.10 - 2021.09
                                     </span>
-                                    <span className="ml-4">
+                                    <span className="font-medium text-gray-900">
                                         <Trans>China Electronics Technology Group 15th Research Institute</Trans>
                                     </span>
                                 </div>
-                                <div className="resume__exper--content text-sm font-medium font-sans">
+                                <div className="resume__exper--content text-sm leading-6">
                                     <Trans>Mainly used the React and Vue frameworks, connected with the company&apos;s military-industrial projects, and developed EChart visualization views and PC/mobile web pages.</Trans>
                                 </div>
                             </div>
                             <div className="resume__exper--item">
-                                <div className="resume__exper--title text-base font-medium font-sans">
-                                    <span>
+                                <div className="resume__exper--title text-sm">
+                                    <span className="w-[150px] shrink-0 text-gray-500">
                                         2019.07 - 2020.09
                                     </span>
-                                    <span className="ml-4">
+                                    <span className="font-medium text-gray-900">
                                         <Trans>Tianjin Shiqiao International Logistics Co., Ltd.</Trans>
                                     </span>
                                 </div>
-                                <div className="resume__exper--content text-sm font-medium font-sans">
+                                <div className="resume__exper--content text-sm leading-6">
                                     <Trans>Used the React framework, connected with the React Native development of the company&apos;s fuel card/fuel station Android and iOS apps, and was responsible for H5 and PC business function implementation.</Trans>
                                 </div>
                             </div>
                             <div className="resume__exper--item">
-                                <div className="resume__exper--title text-base font-medium font-sans">
-                                    <span>
+                                <div className="resume__exper--title text-sm">
+                                    <span className="w-[150px] shrink-0 text-gray-500">
                                         2018.07 - 2018.12
                                     </span>
-                                    <span className="ml-4">
+                                    <span className="font-medium text-gray-900">
                                         <Trans>Tencent Computer Systems Co., Ltd. (Internship)</Trans>
                                     </span>
                                 </div>
-                                <div className="resume__exper--content text-sm font-medium font-sans">
+                                <div className="resume__exper--content text-sm leading-6">
                                     <Trans>Designed and implemented a JavaScript obfuscation system, distinguished malicious sliding trajectories and automaton malicious logins based on machine learning, and developed H5 and PC features using React.</Trans>
                                 </div>
                             </div>
                         </div>
                     </article>
-                    <article>
+                    <article className="mb-8">
                         <div className="resume__title">
                             <Trans>Honors and Awards</Trans>
                         </div>
                         <div className="resume__content">
-                            <div className="flex text-base font-medium font-sans">
-                                <div className="col-span-1.5 mr-10">2017.05</div>
+                            <div className="grid grid-cols-[100px_1fr] gap-x-6 text-sm leading-6 text-gray-800">
+                                <div>2017.05</div>
                                 <div><Trans>Intermediate Software Designer Certificate</Trans></div>
                             </div>
-                            <div className="flex text-base font-medium font-sans">
-                                <div className="col-span-1.5 mr-10">2017.09</div>
+                            <div className="grid grid-cols-[100px_1fr] gap-x-6 text-sm leading-6 text-gray-800 mt-1.5">
+                                <div>2017.09</div>
                                 <div><Trans>Third Prize of the Beijing-Tianjin-Hebei Graduate Information Security Competition</Trans></div>
                             </div>
                         </div>
                     </article>
-                    <article>
+                    <article className="mb-8">
                         <div className="resume__title">
                             <Trans>Self Evaluation</Trans>
                         </div>
-                        <div className="resume__content text-sm font-semibold font-serif">
+                        <div className="resume__content text-sm leading-6 text-gray-800">
                             <Trans>Front-end engineering experience across finance, securities and internet industries, with the ability to build a front-end engineering system and component libraries from 0 to 1. In recent years, actively exploring the AI Agent direction, independently designed and implemented a multi-Agent collaboration system, with practical experience in productizing and engineeringizing LLM capabilities. I maintain strong curiosity about new technologies, am good at turning cutting-edge technologies into implementable engineering solutions, have strong stress resistance, and love teamwork.</Trans>
                         </div>
                     </article>
-                    <article>
+                    <article className="mb-8">
                         <div className="resume__title">
                             <Trans>Interests</Trans>
                         </div>
-                        <div className="resume__content text-sm font-semibold font-serif">
+                        <div className="resume__content text-sm leading-6 text-gray-800">
                             <Trans>Climbing mountains, running, swimming</Trans>
                         </div>
                     </article>
                 </main>
-                <footer className="bg-resume-blue mt-2.5 h-[100px]"></footer>
+                <footer className="bg-resume-blue h-2"></footer>
             </div>
         </Layout>
 
