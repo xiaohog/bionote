@@ -136,13 +136,13 @@ function Resume() {
                         /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("h2", {
                             className: "text-4xl font-normal pr-5",
                             children: /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx(_lingui_react__WEBPACK_IMPORTED_MODULE_2__.Trans, {
-                                id: "qYONIl"
+                                id: "Teap+B"
                             })
                         }),
                         /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("span", {
                             className: "text-2xl font-normal",
                             children: /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx(_lingui_react__WEBPACK_IMPORTED_MODULE_2__.Trans, {
-                                id: "cqk/I4"
+                                id: "nVUNBs"
                             })
                         })
                     ]
@@ -176,7 +176,7 @@ function Resume() {
                                 /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx((next_image__WEBPACK_IMPORTED_MODULE_4___default()), {
                                     className: "resume__img--navnormal",
                                     src: (0,_utils_image__WEBPACK_IMPORTED_MODULE_5__/* .imageSrc */ .R)("addressImage"),
-                                    alt: "birth"
+                                    alt: "address"
                                 }),
                                 /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("span", {
                                     className: "ml-3",
@@ -198,7 +198,7 @@ function Resume() {
                                 /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx((next_image__WEBPACK_IMPORTED_MODULE_4___default()), {
                                     className: "resume__img--navnormal",
                                     src: (0,_utils_image__WEBPACK_IMPORTED_MODULE_5__/* .imageSrc */ .R)("phoneImage"),
-                                    alt: "birth"
+                                    alt: "phone"
                                 }),
                                 /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("span", {
                                     className: "ml-3",
@@ -208,9 +208,7 @@ function Resume() {
                                 }),
                                 /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("span", {
                                     className: "ml-3",
-                                    children: /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx(_lingui_react__WEBPACK_IMPORTED_MODULE_2__.Trans, {
-                                        id: "N+oTl1"
-                                    })
+                                    children: "17612200673"
                                 })
                             ]
                         }),
@@ -220,7 +218,7 @@ function Resume() {
                                 /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx((next_image__WEBPACK_IMPORTED_MODULE_4___default()), {
                                     className: "resume__img--navnormal",
                                     src: (0,_utils_image__WEBPACK_IMPORTED_MODULE_5__/* .imageSrc */ .R)("emailImage"),
-                                    alt: "birth"
+                                    alt: "email"
                                 }),
                                 /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("span", {
                                     className: "ml-3",
@@ -230,9 +228,7 @@ function Resume() {
                                 }),
                                 /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("span", {
                                     className: "ml-3",
-                                    children: /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx(_lingui_react__WEBPACK_IMPORTED_MODULE_2__.Trans, {
-                                        id: "aNM7cK"
-                                    })
+                                    children: "2522202958@qq.com"
                                 })
                             ]
                         }),
@@ -242,7 +238,7 @@ function Resume() {
                                 /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx((next_image__WEBPACK_IMPORTED_MODULE_4___default()), {
                                     className: "resume__img--navnormal",
                                     src: (0,_utils_image__WEBPACK_IMPORTED_MODULE_5__/* .imageSrc */ .R)("salaryImage"),
-                                    alt: "birth"
+                                    alt: "salary"
                                 }),
                                 /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("span", {
                                     className: "ml-3",
@@ -253,7 +249,7 @@ function Resume() {
                                 /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("span", {
                                     className: "ml-3",
                                     children: /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx(_lingui_react__WEBPACK_IMPORTED_MODULE_2__.Trans, {
-                                        id: "JhsDS6"
+                                        id: "7yjuOk"
                                     })
                                 })
                             ]
@@ -271,36 +267,62 @@ function Resume() {
                                         id: "A/SzBe"
                                     })
                                 }),
-                                /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("div", {
+                                /*#__PURE__*/ (0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", {
                                     className: "resume__content",
-                                    children: /*#__PURE__*/ (0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", {
-                                        className: "flex text-base font-medium font-sans",
-                                        children: [
-                                            /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("div", {
-                                                className: "col-span-1.5 mr-10",
-                                                children: /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx(_lingui_react__WEBPACK_IMPORTED_MODULE_2__.Trans, {
-                                                    id: "vxmnLk"
+                                    children: [
+                                        /*#__PURE__*/ (0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", {
+                                            className: "flex text-base font-medium font-sans",
+                                            children: [
+                                                /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("div", {
+                                                    className: "col-span-1.5 mr-10",
+                                                    children: "2017.09-2019.06"
+                                                }),
+                                                /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("div", {
+                                                    className: "col-span-1.5 mr-10",
+                                                    children: /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx(_lingui_react__WEBPACK_IMPORTED_MODULE_2__.Trans, {
+                                                        id: "KF3ozp"
+                                                    })
+                                                }),
+                                                /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("div", {
+                                                    className: "col-span-2 mr-10",
+                                                    children: /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx(_lingui_react__WEBPACK_IMPORTED_MODULE_2__.Trans, {
+                                                        id: "pWHDpC"
+                                                    })
+                                                }),
+                                                /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("div", {
+                                                    children: /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx(_lingui_react__WEBPACK_IMPORTED_MODULE_2__.Trans, {
+                                                        id: "U8raoE"
+                                                    })
                                                 })
-                                            }),
-                                            /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("div", {
-                                                className: "col-span-1.5 mr-10",
-                                                children: /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx(_lingui_react__WEBPACK_IMPORTED_MODULE_2__.Trans, {
-                                                    id: "KF3ozp"
+                                            ]
+                                        }),
+                                        /*#__PURE__*/ (0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", {
+                                            className: "flex text-base font-medium font-sans",
+                                            children: [
+                                                /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("div", {
+                                                    className: "col-span-1.5 mr-10",
+                                                    children: "2013.09-2017.06"
+                                                }),
+                                                /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("div", {
+                                                    className: "col-span-1.5 mr-10",
+                                                    children: /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx(_lingui_react__WEBPACK_IMPORTED_MODULE_2__.Trans, {
+                                                        id: "jYBpMl"
+                                                    })
+                                                }),
+                                                /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("div", {
+                                                    className: "col-span-2 mr-10",
+                                                    children: /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx(_lingui_react__WEBPACK_IMPORTED_MODULE_2__.Trans, {
+                                                        id: "FmbppG"
+                                                    })
+                                                }),
+                                                /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("div", {
+                                                    children: /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx(_lingui_react__WEBPACK_IMPORTED_MODULE_2__.Trans, {
+                                                        id: "rO3zP7"
+                                                    })
                                                 })
-                                            }),
-                                            /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("div", {
-                                                className: "col-span-2 mr-10",
-                                                children: /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx(_lingui_react__WEBPACK_IMPORTED_MODULE_2__.Trans, {
-                                                    id: "pWHDpC"
-                                                })
-                                            }),
-                                            /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("div", {
-                                                children: /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx(_lingui_react__WEBPACK_IMPORTED_MODULE_2__.Trans, {
-                                                    id: "lYQSMr"
-                                                })
-                                            })
-                                        ]
-                                    })
+                                            ]
+                                        })
+                                    ]
                                 })
                             ]
                         }),
@@ -318,25 +340,31 @@ function Resume() {
                                         /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("div", {
                                             className: "text-sm font-semibold font-serif",
                                             children: /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx(_lingui_react__WEBPACK_IMPORTED_MODULE_2__.Trans, {
-                                                id: "IkPxq6"
+                                                id: "QgsLhz"
                                             })
                                         }),
                                         /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("div", {
                                             className: "text-sm font-semibold font-serif mt-2",
                                             children: /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx(_lingui_react__WEBPACK_IMPORTED_MODULE_2__.Trans, {
-                                                id: "N8tWmv"
+                                                id: "M57e36"
                                             })
                                         }),
                                         /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("div", {
                                             className: "text-sm font-semibold font-serif mt-2",
                                             children: /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx(_lingui_react__WEBPACK_IMPORTED_MODULE_2__.Trans, {
-                                                id: "QAPHc5"
+                                                id: "bLqAwA"
                                             })
                                         }),
                                         /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("div", {
                                             className: "text-sm font-semibold font-serif mt-2",
                                             children: /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx(_lingui_react__WEBPACK_IMPORTED_MODULE_2__.Trans, {
-                                                id: "Z1pn8z"
+                                                id: "ByI2bf"
+                                            })
+                                        }),
+                                        /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("div", {
+                                            className: "text-sm font-semibold font-serif mt-2",
+                                            children: /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx(_lingui_react__WEBPACK_IMPORTED_MODULE_2__.Trans, {
+                                                id: "T01px2"
                                             })
                                         })
                                     ]
@@ -354,19 +382,43 @@ function Resume() {
                                 /*#__PURE__*/ (0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", {
                                     className: "resume__content",
                                     children: [
+                                        /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("div", {
+                                            className: "text-sm font-medium font-sans mb-2",
+                                            children: /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx(_lingui_react__WEBPACK_IMPORTED_MODULE_2__.Trans, {
+                                                id: "aVvHWw"
+                                            })
+                                        }),
                                         /*#__PURE__*/ (0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", {
                                             className: "resume__pro--item",
                                             children: [
                                                 /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("div", {
                                                     className: "resume__pro--title",
                                                     children: /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx(_lingui_react__WEBPACK_IMPORTED_MODULE_2__.Trans, {
-                                                        id: "1eSnSJ"
+                                                        id: "/SwTjO"
                                                     })
                                                 }),
                                                 /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("div", {
                                                     className: "resume__pro--content",
                                                     children: /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx(_lingui_react__WEBPACK_IMPORTED_MODULE_2__.Trans, {
-                                                        id: "eRpugg"
+                                                        id: "brN4h/"
+                                                    })
+                                                }),
+                                                /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("div", {
+                                                    className: "resume__pro--content",
+                                                    children: /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx(_lingui_react__WEBPACK_IMPORTED_MODULE_2__.Trans, {
+                                                        id: "PAjqNi"
+                                                    })
+                                                }),
+                                                /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("div", {
+                                                    className: "resume__pro--content",
+                                                    children: /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx(_lingui_react__WEBPACK_IMPORTED_MODULE_2__.Trans, {
+                                                        id: "+x8vjK"
+                                                    })
+                                                }),
+                                                /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("div", {
+                                                    className: "resume__pro--content",
+                                                    children: /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx(_lingui_react__WEBPACK_IMPORTED_MODULE_2__.Trans, {
+                                                        id: "vhb5FR"
                                                     })
                                                 })
                                             ]
@@ -377,13 +429,82 @@ function Resume() {
                                                 /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("div", {
                                                     className: "resume__pro--title",
                                                     children: /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx(_lingui_react__WEBPACK_IMPORTED_MODULE_2__.Trans, {
-                                                        id: "6YSLdx"
+                                                        id: "SFa9rv"
                                                     })
                                                 }),
                                                 /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("div", {
                                                     className: "resume__pro--content",
                                                     children: /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx(_lingui_react__WEBPACK_IMPORTED_MODULE_2__.Trans, {
-                                                        id: "2wcPTj"
+                                                        id: "kn0LXM"
+                                                    })
+                                                }),
+                                                /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("div", {
+                                                    className: "resume__pro--content",
+                                                    children: /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx(_lingui_react__WEBPACK_IMPORTED_MODULE_2__.Trans, {
+                                                        id: "VmU7w+"
+                                                    })
+                                                }),
+                                                /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("div", {
+                                                    className: "resume__pro--content",
+                                                    children: /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx(_lingui_react__WEBPACK_IMPORTED_MODULE_2__.Trans, {
+                                                        id: "06PGXy"
+                                                    })
+                                                }),
+                                                /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("div", {
+                                                    className: "resume__pro--content",
+                                                    children: /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx(_lingui_react__WEBPACK_IMPORTED_MODULE_2__.Trans, {
+                                                        id: "+fp4dr"
+                                                    })
+                                                })
+                                            ]
+                                        }),
+                                        /*#__PURE__*/ (0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", {
+                                            className: "resume__pro--item",
+                                            children: [
+                                                /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("div", {
+                                                    className: "resume__pro--title",
+                                                    children: /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx(_lingui_react__WEBPACK_IMPORTED_MODULE_2__.Trans, {
+                                                        id: "HhuIoW"
+                                                    })
+                                                }),
+                                                /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("div", {
+                                                    className: "resume__pro--content",
+                                                    children: /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx(_lingui_react__WEBPACK_IMPORTED_MODULE_2__.Trans, {
+                                                        id: "xvZt8n"
+                                                    })
+                                                })
+                                            ]
+                                        }),
+                                        /*#__PURE__*/ (0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", {
+                                            className: "resume__pro--item",
+                                            children: [
+                                                /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("div", {
+                                                    className: "resume__pro--title",
+                                                    children: /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx(_lingui_react__WEBPACK_IMPORTED_MODULE_2__.Trans, {
+                                                        id: "S2FLfJ"
+                                                    })
+                                                }),
+                                                /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("div", {
+                                                    className: "resume__pro--content",
+                                                    children: /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx(_lingui_react__WEBPACK_IMPORTED_MODULE_2__.Trans, {
+                                                        id: "OxrL2m"
+                                                    })
+                                                })
+                                            ]
+                                        }),
+                                        /*#__PURE__*/ (0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", {
+                                            className: "resume__pro--item",
+                                            children: [
+                                                /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("div", {
+                                                    className: "resume__pro--title",
+                                                    children: /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx(_lingui_react__WEBPACK_IMPORTED_MODULE_2__.Trans, {
+                                                        id: "CXJPFq"
+                                                    })
+                                                }),
+                                                /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("div", {
+                                                    className: "resume__pro--content",
+                                                    children: /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx(_lingui_react__WEBPACK_IMPORTED_MODULE_2__.Trans, {
+                                                        id: "acvSYR"
                                                     })
                                                 })
                                             ]
@@ -400,7 +521,7 @@ function Resume() {
                                                 /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("div", {
                                                     className: "resume__pro--content",
                                                     children: /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx(_lingui_react__WEBPACK_IMPORTED_MODULE_2__.Trans, {
-                                                        id: "S0/C2u"
+                                                        id: "LMxHHH"
                                                     })
                                                 })
                                             ]
@@ -411,19 +532,47 @@ function Resume() {
                                                 /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("div", {
                                                     className: "resume__pro--title",
                                                     children: /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx(_lingui_react__WEBPACK_IMPORTED_MODULE_2__.Trans, {
-                                                        id: "N+NAk6"
+                                                        id: "HwNv0I"
                                                     })
                                                 }),
                                                 /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("div", {
                                                     className: "resume__pro--content",
                                                     children: /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx(_lingui_react__WEBPACK_IMPORTED_MODULE_2__.Trans, {
-                                                        id: "dMjdz6"
+                                                        id: "jUmudf"
+                                                    })
+                                                })
+                                            ]
+                                        }),
+                                        /*#__PURE__*/ (0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", {
+                                            className: "resume__pro--item",
+                                            children: [
+                                                /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("div", {
+                                                    className: "resume__pro--title",
+                                                    children: /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx(_lingui_react__WEBPACK_IMPORTED_MODULE_2__.Trans, {
+                                                        id: "VJz+lE"
                                                     })
                                                 }),
                                                 /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("div", {
                                                     className: "resume__pro--content",
                                                     children: /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx(_lingui_react__WEBPACK_IMPORTED_MODULE_2__.Trans, {
-                                                        id: "yDj6/S"
+                                                        id: "GUkew8"
+                                                    })
+                                                })
+                                            ]
+                                        }),
+                                        /*#__PURE__*/ (0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", {
+                                            className: "resume__pro--item",
+                                            children: [
+                                                /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("div", {
+                                                    className: "resume__pro--title",
+                                                    children: /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx(_lingui_react__WEBPACK_IMPORTED_MODULE_2__.Trans, {
+                                                        id: "Odjny2"
+                                                    })
+                                                }),
+                                                /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("div", {
+                                                    className: "resume__pro--content",
+                                                    children: /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx(_lingui_react__WEBPACK_IMPORTED_MODULE_2__.Trans, {
+                                                        id: "j/Rxx4"
                                                     })
                                                 })
                                             ]
@@ -437,24 +586,27 @@ function Resume() {
                                 /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("div", {
                                     className: "resume__title",
                                     children: /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx(_lingui_react__WEBPACK_IMPORTED_MODULE_2__.Trans, {
-                                        id: "mw+AX0"
+                                        id: "pIqaDf"
                                     })
                                 }),
                                 /*#__PURE__*/ (0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", {
                                     className: "resume__content",
                                     children: [
                                         /*#__PURE__*/ (0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", {
+                                            className: "resume__exper--item",
                                             children: [
                                                 /*#__PURE__*/ (0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", {
                                                     className: "resume__exper--title text-base font-medium font-sans",
                                                     children: [
                                                         /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("span", {
-                                                            children: "2018.07—2018.12"
+                                                            children: /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx(_lingui_react__WEBPACK_IMPORTED_MODULE_2__.Trans, {
+                                                                id: "RInpeV"
+                                                            })
                                                         }),
                                                         /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("span", {
                                                             className: "ml-4",
                                                             children: /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx(_lingui_react__WEBPACK_IMPORTED_MODULE_2__.Trans, {
-                                                                id: "nskUoE"
+                                                                id: "tNpvGA"
                                                             })
                                                         })
                                                     ]
@@ -462,7 +614,7 @@ function Resume() {
                                                 /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("div", {
                                                     className: "resume__exper--content text-sm font-medium font-sans",
                                                     children: /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx(_lingui_react__WEBPACK_IMPORTED_MODULE_2__.Trans, {
-                                                        id: "BPPuWq"
+                                                        id: "EOsOLU"
                                                     })
                                                 })
                                             ]
@@ -474,12 +626,12 @@ function Resume() {
                                                     className: "resume__exper--title text-base font-medium font-sans",
                                                     children: [
                                                         /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("span", {
-                                                            children: "2019.07—2020.09"
+                                                            children: "2023.12 - 2025.02"
                                                         }),
                                                         /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("span", {
                                                             className: "ml-4",
                                                             children: /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx(_lingui_react__WEBPACK_IMPORTED_MODULE_2__.Trans, {
-                                                                id: "ja6G7e"
+                                                                id: "riRM0q"
                                                             })
                                                         })
                                                     ]
@@ -487,7 +639,7 @@ function Resume() {
                                                 /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("div", {
                                                     className: "resume__exper--content text-sm font-medium font-sans",
                                                     children: /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx(_lingui_react__WEBPACK_IMPORTED_MODULE_2__.Trans, {
-                                                        id: "khmzjv"
+                                                        id: "W7Cndo"
                                                     })
                                                 })
                                             ]
@@ -499,7 +651,32 @@ function Resume() {
                                                     className: "resume__exper--title text-base font-medium font-sans",
                                                     children: [
                                                         /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("span", {
-                                                            children: "2020.10—2021.09"
+                                                            children: "2021.10 - 2023.11"
+                                                        }),
+                                                        /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("span", {
+                                                            className: "ml-4",
+                                                            children: /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx(_lingui_react__WEBPACK_IMPORTED_MODULE_2__.Trans, {
+                                                                id: "tHX3Dz"
+                                                            })
+                                                        })
+                                                    ]
+                                                }),
+                                                /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("div", {
+                                                    className: "resume__exper--content text-sm font-medium font-sans",
+                                                    children: /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx(_lingui_react__WEBPACK_IMPORTED_MODULE_2__.Trans, {
+                                                        id: "bCbCm+"
+                                                    })
+                                                })
+                                            ]
+                                        }),
+                                        /*#__PURE__*/ (0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", {
+                                            className: "resume__exper--item",
+                                            children: [
+                                                /*#__PURE__*/ (0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", {
+                                                    className: "resume__exper--title text-base font-medium font-sans",
+                                                    children: [
+                                                        /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("span", {
+                                                            children: "2020.10 - 2021.09"
                                                         }),
                                                         /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("span", {
                                                             className: "ml-4",
@@ -512,7 +689,7 @@ function Resume() {
                                                 /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("div", {
                                                     className: "resume__exper--content text-sm font-medium font-sans",
                                                     children: /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx(_lingui_react__WEBPACK_IMPORTED_MODULE_2__.Trans, {
-                                                        id: "bqkZJF"
+                                                        id: "Uvf6dJ"
                                                     })
                                                 })
                                             ]
@@ -524,14 +701,12 @@ function Resume() {
                                                     className: "resume__exper--title text-base font-medium font-sans",
                                                     children: [
                                                         /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("span", {
-                                                            children: /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx(_lingui_react__WEBPACK_IMPORTED_MODULE_2__.Trans, {
-                                                                id: "lqUZYe"
-                                                            })
+                                                            children: "2019.07 - 2020.09"
                                                         }),
                                                         /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("span", {
                                                             className: "ml-4",
                                                             children: /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx(_lingui_react__WEBPACK_IMPORTED_MODULE_2__.Trans, {
-                                                                id: "Behj+T"
+                                                                id: "Bhdehi"
                                                             })
                                                         })
                                                     ]
@@ -539,7 +714,7 @@ function Resume() {
                                                 /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("div", {
                                                     className: "resume__exper--content text-sm font-medium font-sans",
                                                     children: /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx(_lingui_react__WEBPACK_IMPORTED_MODULE_2__.Trans, {
-                                                        id: "YAucyi"
+                                                        id: "Sy+OJI"
                                                     })
                                                 })
                                             ]
@@ -551,14 +726,12 @@ function Resume() {
                                                     className: "resume__exper--title text-base font-medium font-sans",
                                                     children: [
                                                         /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("span", {
-                                                            children: /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx(_lingui_react__WEBPACK_IMPORTED_MODULE_2__.Trans, {
-                                                                id: "415GxD"
-                                                            })
+                                                            children: "2018.07 - 2018.12"
                                                         }),
                                                         /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("span", {
                                                             className: "ml-4",
                                                             children: /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx(_lingui_react__WEBPACK_IMPORTED_MODULE_2__.Trans, {
-                                                                id: "pkzNKb"
+                                                                id: "fbLf6l"
                                                             })
                                                         })
                                                     ]
@@ -566,7 +739,50 @@ function Resume() {
                                                 /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("div", {
                                                     className: "resume__exper--content text-sm font-medium font-sans",
                                                     children: /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx(_lingui_react__WEBPACK_IMPORTED_MODULE_2__.Trans, {
-                                                        id: "kbo/4T"
+                                                        id: "Jsrj1k"
+                                                    })
+                                                })
+                                            ]
+                                        })
+                                    ]
+                                })
+                            ]
+                        }),
+                        /*#__PURE__*/ (0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("article", {
+                            children: [
+                                /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("div", {
+                                    className: "resume__title",
+                                    children: /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx(_lingui_react__WEBPACK_IMPORTED_MODULE_2__.Trans, {
+                                        id: "oBFG2u"
+                                    })
+                                }),
+                                /*#__PURE__*/ (0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", {
+                                    className: "resume__content",
+                                    children: [
+                                        /*#__PURE__*/ (0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", {
+                                            className: "flex text-base font-medium font-sans",
+                                            children: [
+                                                /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("div", {
+                                                    className: "col-span-1.5 mr-10",
+                                                    children: "2017.05"
+                                                }),
+                                                /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("div", {
+                                                    children: /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx(_lingui_react__WEBPACK_IMPORTED_MODULE_2__.Trans, {
+                                                        id: "Y8Gxob"
+                                                    })
+                                                })
+                                            ]
+                                        }),
+                                        /*#__PURE__*/ (0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", {
+                                            className: "flex text-base font-medium font-sans",
+                                            children: [
+                                                /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("div", {
+                                                    className: "col-span-1.5 mr-10",
+                                                    children: "2017.09"
+                                                }),
+                                                /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("div", {
+                                                    children: /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx(_lingui_react__WEBPACK_IMPORTED_MODULE_2__.Trans, {
+                                                        id: "y31h5C"
                                                     })
                                                 })
                                             ]
@@ -586,7 +802,7 @@ function Resume() {
                                 /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("div", {
                                     className: "resume__content text-sm font-semibold font-serif",
                                     children: /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx(_lingui_react__WEBPACK_IMPORTED_MODULE_2__.Trans, {
-                                        id: "HcZxBt"
+                                        id: "jCP9AC"
                                     })
                                 })
                             ]
@@ -596,13 +812,13 @@ function Resume() {
                                 /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("div", {
                                     className: "resume__title",
                                     children: /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx(_lingui_react__WEBPACK_IMPORTED_MODULE_2__.Trans, {
-                                        id: "LSuzmY"
+                                        id: "65VN7K"
                                     })
                                 }),
                                 /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("div", {
                                     className: "resume__content text-sm font-semibold font-serif",
                                     children: /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx(_lingui_react__WEBPACK_IMPORTED_MODULE_2__.Trans, {
-                                        id: "sHtIsW"
+                                        id: "tiKZkC"
                                     })
                                 })
                             ]
