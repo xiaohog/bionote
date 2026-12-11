@@ -133,11 +133,6 @@ a {
     visibility: hidden;
 }
 
-/* 打印专用：末页蓝条贴纸底。spacer 高度由导出时按 A4 分页计算写入内联样式 */
-.resume__footer--print div:last-child{
-    width: 100%;
-}
-
 @media print {
     /* 工具条、预载 iframe、语言切换按钮、屏显底条不进 PDF（导出 PDF 与参考模板一致无页底蓝条） */
     .resume-toolbar,
@@ -148,6 +143,10 @@ a {
     }
     .resume__center--main {
         box-shadow: none !important;
+    }
+    /* 末区块的尾随 margin 在文档末尾会产生 32px 多余空白，打印时裁掉 */
+    main > article:last-child {
+        margin-bottom: 0 !important;
     }
     body {
         background: none !important;
