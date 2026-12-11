@@ -6,6 +6,7 @@ import { ResumeExportToolbar } from "../components/ResumeExportToolbar";
 import Image from "next/image";
 import { imageSrc } from "../utils/image";
 import { useRef } from "react"
+import { useRouter } from "next/router"
 
 
 export const getStaticProps: GetStaticProps = async (ctx) => {
@@ -19,6 +20,7 @@ export const getStaticProps: GetStaticProps = async (ctx) => {
 
 export default function Resume() {
     const pageRef = useRef<HTMLDivElement>(null)
+    const { locale } = useRouter()
     return (
         <Layout>
             <div className="w-full max-w-[794px] mx-auto">
@@ -34,7 +36,7 @@ export default function Resume() {
                     alt="resume photo"
                 />
                 <header className="bg-resume-blue h-[120px] w-full flex items-center px-14">
-                    <h1 className="text-white text-[28px] font-semibold tracking-[0.3em]">
+                    <h1 className={`text-white text-[28px] font-semibold ${locale === "zh" ? "tracking-[0.3em]" : "tracking-[0.06em]"}`}>
                         <Trans>Personal Resume</Trans>
                     </h1>
                 </header>
