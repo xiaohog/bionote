@@ -264,7 +264,7 @@ function Resume() {
                 /*#__PURE__*/ (0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", {
                     ref: pageRef,
                     "data-resume-page": true,
-                    className: "w-full bg-white shadow-md resume__center--main",
+                    className: "w-full max-w-[794px] bg-white shadow-md resume__center--main",
                     children: [
                         /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx((next_image__WEBPACK_IMPORTED_MODULE_5___default()), {
                             className: "resume__img--photo",
@@ -976,6 +976,9 @@ function Resume() {
                                     ]
                                 })
                             ]
+                        }),
+                        /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("footer", {
+                            className: "resume__footer--screen bg-resume-blue h-[18px]"
                         })
                     ]
                 })
