@@ -231,7 +231,7 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _components_ResumeExportToolbar__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(1784);
 /* harmony import */ var next_image__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(5675);
 /* harmony import */ var next_image__WEBPACK_IMPORTED_MODULE_5___default = /*#__PURE__*/__webpack_require__.n(next_image__WEBPACK_IMPORTED_MODULE_5__);
-/* harmony import */ var _utils_image__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(1610);
+/* harmony import */ var _utils_image__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(2524);
 /* harmony import */ var react__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(6689);
 /* harmony import */ var react__WEBPACK_IMPORTED_MODULE_7___default = /*#__PURE__*/__webpack_require__.n(react__WEBPACK_IMPORTED_MODULE_7__);
 var __webpack_async_dependencies__ = __webpack_handle_async_dependencies__([_i18n__WEBPACK_IMPORTED_MODULE_1__, _lingui_react__WEBPACK_IMPORTED_MODULE_2__, _components_Layout__WEBPACK_IMPORTED_MODULE_3__, _components_ResumeExportToolbar__WEBPACK_IMPORTED_MODULE_4__]);
@@ -266,8 +266,19 @@ function Resume() {
                     "data-resume-page": true,
                     className: "w-full bg-white shadow-md resume__center--main",
                     children: [
+                        /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx((next_image__WEBPACK_IMPORTED_MODULE_5___default()), {
+                            className: "resume__img--photo",
+                            src: (0,_utils_image__WEBPACK_IMPORTED_MODULE_6__/* .imageSrc */ .R)("photoImage"),
+                            alt: "resume photo"
+                        }),
                         /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("header", {
-                            className: "bg-resume-blue h-2 w-full"
+                            className: "bg-resume-blue h-[105px] w-full flex items-center px-14",
+                            children: /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("h1", {
+                                className: "text-white text-[28px] font-semibold tracking-[0.3em]",
+                                children: /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx(_lingui_react__WEBPACK_IMPORTED_MODULE_2__.Trans, {
+                                    id: "mco0Ps"
+                                })
+                            })
                         }),
                         /*#__PURE__*/ (0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("header", {
                             className: "px-14 pt-6 pb-4",
@@ -967,7 +978,7 @@ function Resume() {
                             ]
                         }),
                         /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("footer", {
-                            className: "bg-resume-blue h-2"
+                            className: "bg-resume-blue h-[18px]"
                         })
                     ]
                 })
@@ -981,7 +992,7 @@ __webpack_async_result__();
 
 /***/ }),
 
-/***/ 1610:
+/***/ 2524:
 /***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
 
 
@@ -1000,7 +1011,10 @@ __webpack_require__.d(__webpack_exports__, {
 /* harmony default export */ const email = ({"src":"/_next/static/media/email.c9538b18.png","height":13,"width":12,"blurDataURL":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAcAAAAICAYAAAA1BOUGAAAArElEQVR42iWMPQoCMRCFU3gQO0uxs1/BPYCCpZ23sMu4jZ0/6FrYiMwcQch4AUtBECxtLayF+KEDybz3vpeEqN4IjKgPxPwllvqBYZMzUdOQUgZm9AfQ+wPzAlOJpj3gSKlG19FSN2DevGgSFBSnYucSPQE+A0EGLkS9wy5n6m3gAZ+DcFF4AOaVeosXS367iwERV+CJMP+KbLIL5xYwI1orzJbShsKavYuWxl/LYoLhKN3ppwAAAABJRU5ErkJggg==","blurWidth":7,"blurHeight":8});
 ;// CONCATENATED MODULE: ./src/images/myIcon/salary.png
 /* harmony default export */ const salary = ({"src":"/_next/static/media/salary.15831c45.png","height":10,"width":16,"blurDataURL":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAFCAYAAAB4ka1VAAAAbklEQVR42jWLsQ2AMAwEXdKxBpRMkDYzsAVVJrDFKs4MxFTMkGFACm8ULJ30Pv0TZxtEy8xqCVTJpcIlUZt2PQbCE8GFUpMM1BoD+ZxFLzgL5M1aHs4A2R3h/sKKBdYdZHe9cDojZABbJ7gjInoB4qZa0+p+miQAAAAASUVORK5CYII=","blurWidth":8,"blurHeight":5});
+;// CONCATENATED MODULE: ./src/images/photo.png
+/* harmony default export */ const photo = ({"src":"/_next/static/media/photo.8dff14a8.png","height":313,"width":254,"blurDataURL":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAYAAAAICAIAAABVpBlvAAAAiklEQVR42mP49+/f/////4EQCAC5DEDqzZu3M3pau5rqXr95A+SChC6fO7VrctHyhoQDe3ZBhV7cvnxjx+KjSyddOrIXJAQ04vf3L/f2r90xqfrN88dQVV++fj2+fubq9pS7t2+ChDZu2BgWFX/m8J63D6+3tXdUVlYxQMCdew9///sfEBjEwMAAAB8wbdm4zdPgAAAAAElFTkSuQmCC","blurWidth":6,"blurHeight":8});
 ;// CONCATENATED MODULE: ./src/utils/image.ts
+
 
 
 
@@ -1011,7 +1025,8 @@ const image_images = {
     addressImage: address,
     phoneImage: phone,
     emailImage: email,
-    salaryImage: salary
+    salaryImage: salary,
+    photoImage: photo
 };
 const imageSrc = (src)=>{
     if (image_images[src]) {

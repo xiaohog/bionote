@@ -11,103 +11,103 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: \n"
 
-#: src/pages/resume.tsx:112
+#: src/pages/resume.tsx:121
 msgid "1. Proficient in front-end frameworks and languages such as Vue, React, JavaScript, and ES6+."
 msgstr "一、熟练掌握Vue、React、JavaScript、ES6+ 等前端框架与语言。"
 
-#: src/pages/resume.tsx:115
+#: src/pages/resume.tsx:124
 msgid "2. Proficient in front-end server-side rendering frameworks such as Next.js, Remix, and Nuxt."
 msgstr "二、熟练掌握Next.js、Remix、Nuxt 等前端服务端渲染框架。"
 
-#: src/pages/resume.tsx:236
+#: src/pages/resume.tsx:245
 msgid "2025.03 - Present"
 msgstr "2025.03 - 至今"
 
-#: src/pages/resume.tsx:118
+#: src/pages/resume.tsx:127
 msgid "3. Proficient in bundling tools such as Webpack, Vite, and Rspack, and in build optimization."
 msgstr "三、熟练掌握Webpack、Vite、Rspack 等打包工具及构建优化。"
 
-#: src/pages/resume.tsx:121
+#: src/pages/resume.tsx:130
 msgid "4. Proficient in using tools such as Git, TAPD, and Jenkins for version control and project release."
 msgstr "四、熟练使用Git、TAPD、Jenkins 等工具进行版本控制与项目发布。"
 
-#: src/pages/resume.tsx:124
+#: src/pages/resume.tsx:133
 msgid "5. Capable of Python back-end and LLM application development; familiar with Function Calling, Agent orchestration, WebSocket communication, process daemons and log monitoring; able to independently complete the architecture design and engineering implementation of AI tools."
 msgstr "五、具备Python 后端与LLM 应用开发能力，熟悉Function Calling、Agent 调度、WebSocket 通信、进程守护与日志监控，能独立完成AI 类工具的架构设计与工程实现。"
 
-#: src/pages/resume.tsx:183
+#: src/pages/resume.tsx:192
 msgid "A comic creation application based on the Konva framework, providing users with an intuitive and easy-to-use visual editing interface. Core features: free rotation/drag layout of comic characters and scenes, multi-layer management of the comic material library, real-time preview, PNG export and operation history forward/backward. It lets users fully unleash their creativity to create personalized comics, bringing a brand-new low-barrier comic creation experience."
 msgstr "基于Konva 框架的漫画创作应用，提供用户一个直观、易用的可视化编辑界面。核心功能：漫画人物与场景的旋转/拖拽自由布局、漫画素材库多层管理、实时预览、PNG 导出与操作历史前进回退。让用户充分发挥创意制作个性化漫画作品，带来了全新的低门槛漫画创作体验。"
 
-#: src/pages/resume.tsx:191
+#: src/pages/resume.tsx:200
 msgid "A large-model workflow orchestration PC project, tech stack Vite + Vue3 + TS + Sass + Vue-Flow + Mitt + Element Plus. Reproduces the core workflow orchestration nodes of the Coze official website (large model nodes, knowledge base nodes, text nodes, etc.); the tech stack differs from the official Coze one (the official site uses React + Semi Design + React Flow). Open-sourced: https://github.com/wxh4321/coze-flow-test ; Online preview: https://wxh4321.github.io/coze-flow-test/#/work_flow"
 msgstr "大模型流程编排PC 端项目，技术栈Vite + Vue3 + TS + Sass + Vue-Flow + Mitt + Element Plus。还原Coze(扣子)官网的流程编排核心节点（大模型节点、知识库节点、文本节点等），技术栈与Coze 官方不同（官方使用React + Semi Design + React Flow）。已开源：https://github.com/wxh4321/coze-flow-test ；在线预览：https://wxh4321.github.io/coze-flow-test/#/work_flow"
 
-#: src/pages/resume.tsx:141
+#: src/pages/resume.tsx:150
 msgid "A multi-Agent framework personally led: sending a message from the Feishu mobile app drives the PC-side Agent to perform development tasks; iterated to v0.50.21 and running stably."
 msgstr "个人主导的多Agent 框架，手机端飞书发消息驱动PC 端Agent 执行开发任务，迭代至v0.50.21，稳定运行。"
 
-#: src/pages/resume.tsx:180
+#: src/pages/resume.tsx:189
 msgid "AI Comic Canvas"
 msgstr "AI 漫画画布"
 
-#: src/pages/resume.tsx:204
+#: src/pages/resume.tsx:213
 msgid "Anxin Sign E-contract Signing System"
 msgstr "安心签电子合同签署系统"
 
-#: src/pages/resume.tsx:158
+#: src/pages/resume.tsx:167
 msgid "As one of the core developers, participated in an enterprise internal MCP (Model Context Protocol) server project, aiming to unify the enterprise R&D toolchain — code hosting, CI/CD, documentation, IM, dependency vulnerability scanning and code quality platforms — into MCP standard tools, so that AI assistants (VS Code Copilot, Claude, etc.) can directly call and execute real business operations. The project has iterated to v2.0.0, containing 9 independently versioned sub-packages, with 11,000+ lines of code."
 msgstr "作为核心开发者之一参与的企业内部MCP（Model Context Protocol）服务器项目，目标是把企业研发工具链——代码托管、CI/CD、文档、IM、依赖漏洞扫描、代码质量平台——统一封装为MCP 标准工具，让AI 助手（VS Code Copilot、Claude 等）能直接调用执行真实业务操作。项目当前迭代至v2.0.0 版本，包含9 个独立版本化子包，代码量1.1 万+行。"
 
-#: src/pages/resume.tsx:49
+#: src/pages/resume.tsx:58
 msgid "Birthday:"
 msgstr "生日："
 
-#: src/pages/resume.tsx:280
+#: src/pages/resume.tsx:289
 msgid "China Electronics Technology Group 15th Research Institute"
 msgstr "中国电子科技集团第十五研究所"
 
-#: src/pages/resume.tsx:343
+#: src/pages/resume.tsx:352
 msgid "Climbing mountains, running, swimming"
 msgstr "爬山、跑步、游泳"
 
-#: src/pages/resume.tsx:56
+#: src/pages/resume.tsx:65
 msgid "Current Residence:"
 msgstr "现居："
 
-#: src/pages/resume.tsx:144
+#: src/pages/resume.tsx:153
 msgid "Design: a three-layer architecture of \"Master Agent + Communication Agent + Professional Agents\": the Master is responsible for understanding, scheduling and task decomposition, with a built-in Agent factory that creates Agents dynamically at runtime; Comm handles screenshot feedback; professional Agents such as Dev register on demand. The Feishu long connection removes the need for public network mapping, and a daemon process plus Git tags achieve automatic rollback on crash."
 msgstr "设计思路：“总Agent+通信Agent+专业Agent”三层架构：Master 负责理解、调度与拆解，内置Agent 工厂可运行时动态建Agent；Comm 负责截图回传；Dev 等专业Agent 按需注册。飞书长连接免公网映射，守护进程+Git tag 实现崩溃自动回滚。"
 
-#: src/pages/resume.tsx:161
+#: src/pages/resume.tsx:170
 msgid "Design: Lerna Monorepo architecture splitting 9 packages by business domain — core (MCP infrastructure and server factory abstraction layer), ado (code and workflows, 60+ tools), confluence (document management), messaging (Outlook email + Teams messages), nexus (dependency vulnerability scanning and automatic fixing), sonar (code quality analysis), ado-upload-app (embedded file upload UI), unified (unified entry aggregating multi-package tools), and shared-tests (public test utilities). The core package extracts the MCP server factory, configuration loading and Zod parameter validation logic, so sub-packages only care about business tool registration, maximizing reuse. The unified entry package aggregates the tools of all sub-packages and exposes a single MCP server externally; users install it into VS Code/VS Code Insiders with one click via stdio mode."
 msgstr "设计思路：采用Lerna Monorepo 架构按业务域拆分9 个包——core（MCP 基础设施与server factory 抽象层）、ado（代码与工作流，60+工具）、confluence（文档管理）、messaging（Outlook 邮件+Teams 消息）、nexus（依赖漏洞扫描与自动修复）、sonar（代码质量分析）、ado-upload-app（嵌入式文件上传UI）、unified（统一入口聚合多包工具）、shared-tests（公共测试工具）。通过core 包抽离MCP server 工厂、配置加载与Zod 参数验证逻辑，子包只关心业务工具注册，最大化复用。统一入口包聚合所有子包工具，对外暴露单一MCP server，用户通过stdio 模式一键安装到VS Code/VS Code Insiders。"
 
-#: src/pages/resume.tsx:310
+#: src/pages/resume.tsx:319
 msgid "Designed and implemented a JavaScript obfuscation system, distinguished malicious sliding trajectories and automaton malicious logins based on machine learning, and developed H5 and PC features using React."
 msgstr "设计实现JavaScript 混淆系统，基于机器学习区分恶意滑动轨迹与自动机恶意登录，使用React 开发H5 与PC 端功能。"
 
-#: src/pages/resume.tsx:102
+#: src/pages/resume.tsx:111
 msgid "Education: Bachelor's Degree"
 msgstr "学历：本科"
 
-#: src/pages/resume.tsx:96
+#: src/pages/resume.tsx:105
 msgid "Education: Master's Degree"
 msgstr "学历：硕士研究生"
 
-#: src/pages/resume.tsx:89
+#: src/pages/resume.tsx:98
 msgid "Educational Background"
 msgstr "教育背景"
 
-#: src/pages/resume.tsx:72
+#: src/pages/resume.tsx:81
 msgid "Email:"
 msgstr "邮箱："
 
-#: src/pages/resume.tsx:155
+#: src/pages/resume.tsx:164
 msgid "Enterprise MCP Toolchain (SC Node MCP)"
 msgstr "企业级MCP 工具链(SC Node MCP)"
 
-#: src/pages/resume.tsx:79
+#: src/pages/resume.tsx:88
 msgid "Expected Salary:"
 msgstr "期待薪资："
 
@@ -119,67 +119,67 @@ msgstr "导出中文版 PDF"
 msgid "Export English Resume PDF"
 msgstr "导出英文版 PDF"
 
-#: src/pages/resume.tsx:335
+#: src/pages/resume.tsx:344
 msgid "Front-end engineering experience across finance, securities and internet industries, with the ability to build a front-end engineering system and component libraries from 0 to 1. In recent years, actively exploring the AI Agent direction, independently designed and implemented a multi-Agent collaboration system, with practical experience in productizing and engineeringizing LLM capabilities. I maintain strong curiosity about new technologies, am good at turning cutting-edge technologies into implementable engineering solutions, have strong stress resistance, and love teamwork."
 msgstr "深耕金融、证券、互联网多行业的前端工程经验，具备从0 到1 搭建前端工程化体系与组件库的能力。近年积极探索AI Agent 方向，独立设计并落地多Agent 协作系统，具备将大模型能力产品化、工程化的实践经验。本人对新技术保持强烈好奇心，擅于将前沿技术转化为可落地的工程方案，抗压能力强，热爱团队协作。"
 
-#: src/pages/resume.tsx:317
+#: src/pages/resume.tsx:326
 msgid "Honors and Awards"
 msgstr "奖项荣誉"
 
-#: src/pages/resume.tsx:212
+#: src/pages/resume.tsx:221
 msgid "Hybrid APP and H5 Development"
 msgstr "混合(Hybrid)APP 与H5 开发"
 
-#: src/pages/resume.tsx:340
+#: src/pages/resume.tsx:349
 msgid "Interests"
 msgstr "兴趣爱好"
 
-#: src/pages/resume.tsx:322
+#: src/pages/resume.tsx:331
 msgid "Intermediate Software Designer Certificate"
 msgstr "软件设计师中级证书"
 
-#: src/pages/resume.tsx:196
+#: src/pages/resume.tsx:205
 msgid "Investment Master Backend Management System"
 msgstr "投资大师后台管理系统"
 
-#: src/pages/resume.tsx:39
+#: src/pages/resume.tsx:48
 msgid "Job Intention: Front-end Development / AI Application Development"
 msgstr "求职意向：前端开发 / AI 应用开发"
 
-#: src/pages/resume.tsx:267
+#: src/pages/resume.tsx:276
 msgid "Kyushu Securities Co., Ltd."
 msgstr "九州证券有限公司"
 
-#: src/pages/resume.tsx:223
+#: src/pages/resume.tsx:232
 msgid "Kyushu Securities' internal financial-report WeChat official account, the Aitougu Mini Program and the JRJ Mini Program (all based on Uniapp multi-platform publishing). The Aitougu Mini Program focused on integrating the WeChat Pay module, realizing the implementation of fund/stock/financial-news businesses in the Mini Program ecosystem."
 msgstr "九州证券内部看财报公众号、爱投顾小程序、金融界小程序（均基于Uniapp 多端发布）。爱投顾小程序重点接入微信支付模块，实现基金/股票/财经资讯类业务在小程序生态的落地。"
 
-#: src/pages/resume.tsx:215
+#: src/pages/resume.tsx:224
 msgid "Led the H5 page development and maintenance of multiple financial Apps: Yinglibao App (HangSeng Light multi-platform publishing), Aitougu App and JRJ App (Vue3 + Vite + Vant), and Investment Master App (Vue2 + Webpack + Vant). Covered the display and interaction of business scenarios such as funds, stocks and financial news, deeply integrated with native App capabilities."
 msgstr "主导多款金融类App 的H5 页面开发与维护：盈利宝App（恒生Light 多端发布）、爱投顾App 与金融界App（Vue3 + Vite + Vant）、投资大师App（Vue2 + Webpack + Vant）。覆盖基金、股票、新闻资讯等业务场景的展示与交互，与App 原生能力深度融合。"
 
-#: src/pages/resume.tsx:100
+#: src/pages/resume.tsx:109
 msgid "Liaoning Technical University"
 msgstr "辽宁工程技术大学"
 
-#: src/pages/resume.tsx:284
+#: src/pages/resume.tsx:293
 msgid "Mainly used the React and Vue frameworks, connected with the company's military-industrial projects, and developed EChart visualization views and PC/mobile web pages."
 msgstr "主要使用React 和Vue 框架，对接公司军工项目，开发EChart 可视化视图与PC/移动端网页。"
 
-#: src/pages/resume.tsx:95
+#: src/pages/resume.tsx:104
 msgid "Major: Computer Technology"
 msgstr "专业：计算机技术"
 
-#: src/pages/resume.tsx:101
+#: src/pages/resume.tsx:110
 msgid "Major: Software Engineering"
 msgstr "专业：软件工程"
 
-#: src/pages/resume.tsx:220
+#: src/pages/resume.tsx:229
 msgid "Mini Program Development"
 msgstr "小程序开发"
 
-#: src/pages/resume.tsx:138
+#: src/pages/resume.tsx:147
 msgid "Multi-Agent Collaboration System (Team-Agent)"
 msgstr "多Agent 协作系统(Team-Agent)"
 
@@ -195,114 +195,118 @@ msgstr "我的简历站"
 msgid "My Website"
 msgstr "我的网站"
 
-#: src/pages/resume.tsx:94
+#: src/pages/resume.tsx:103
 msgid "Nankai University"
 msgstr "天津南开大学"
 
-#: src/pages/resume.tsx:82
+#: src/pages/resume.tsx:91
 msgid "Negotiable"
 msgstr "面议"
 
-#: src/pages/resume.tsx:134
+#: src/pages/resume.tsx:143
 msgid "Note: (sorted from most recent)"
 msgstr "注：（时间由近及远）"
 
-#: src/pages/resume.tsx:65
+#: src/pages/resume.tsx:38
+msgid "Personal Resume"
+msgstr "个人简历"
+
+#: src/pages/resume.tsx:74
 msgid "Phone:"
 msgstr "电话："
 
-#: src/pages/resume.tsx:108
+#: src/pages/resume.tsx:117
 msgid "Professional Skills"
 msgstr "专业技能"
 
-#: src/pages/resume.tsx:130
+#: src/pages/resume.tsx:139
 msgid "Project Experience"
 msgstr "项目经历"
 
-#: src/pages/resume.tsx:175
+#: src/pages/resume.tsx:184
 msgid "Responsible for maintaining and developing the base component library of the Standard Chartered Group service bench public service platform, developing Web Component components based on the Lit framework, serving the entire group's plugin team. Unified the group's front-end UI standards and interaction experience, improving cross-business-line component reuse."
 msgstr "负责维护和开发渣打集团service bench 公共服务平台的基础组件库，基于Lit 框架开发Web Component 组件，服务整个集团的plugin 团队。统一集团前端UI 规范与交互体验，提升跨业务线组件复用率。"
 
-#: src/pages/resume.tsx:258
+#: src/pages/resume.tsx:267
 msgid "Responsible for the development and maintenance of the company's fund department Yinglibao App (Vue, React), and participated in the development of JRJ AI department related businesses."
 msgstr "负责公司基金部门盈利宝App 的开发与维护（Vue、React），并参与金融界AI 部门相关业务开发。"
 
-#: src/pages/resume.tsx:271
+#: src/pages/resume.tsx:280
 msgid "Responsible for the development and maintenance of the company's Investment Master related front-end projects, PC project (React) template building, backend project (NestJS) framework building, and Uniapp Mini Program development."
 msgstr "负责公司投资大师相关前端项目开发与维护、PC 端项目(React)模板搭建、后端项目(NestJS)框架搭建以及Uniapp 小程序开发。"
 
-#: src/pages/resume.tsx:245
+#: src/pages/resume.tsx:254
 msgid "Responsible for the development of the Service Bench public platform component library and basic project maintenance, developing Web Component components based on the Lit framework, serving the entire group's Plugin team; meanwhile, as one of the core developers, participated in the enterprise MCP toolchain project (SC Node MCP, see the 'Project Experience' section)."
 msgstr "负责Service Bench 公共平台组件库开发与基础项目维护，基于Lit 框架开发Web Component 组件，服务整个集团Plugin 团队；同时作为核心开发者之一参与企业级MCP 工具链项目（SC Node MCP，详见“项目经历”章节）。"
 
-#: src/pages/resume.tsx:164
+#: src/pages/resume.tsx:173
 msgid "Results: 104 MCP tools and 103 prompt templates delivered in total, covering core R&D scenarios: Azure DevOps work items (26) / code repositories (20) / Pipelines (12) / Sprints (8) / Test Plans (9), automated PR Review (4, with AI review comments posted directly to PR code lines), Confluence documents (6), SonarQube code quality (6), Nexus IQ dependency vulnerability scanning and automatic fixing (2), email and Teams messages (2), workspace context management (4), etc. Workspace context uses local JSON files to auto-fill project/team/repo namespaces, avoiding repeated parameter passing on each call and significantly improving the multi-step task efficiency of AI assistants."
 msgstr "实现效果：累计交付104 个MCP 工具与103 个提示模板，覆盖：Azure DevOps 工作项(26)/代码仓库(20)/Pipeline(12)/Sprint(8)/Test Plan(9)、自动化PR Review(4，AI 审查意见直接贴到PR 代码行)、Confluence 文档(6)、SonarQube代码质量(6)、Nexus IQ 依赖漏洞扫描与自动修复(2)、邮件与Teams 消息(2)、工作区上下文管理(4)等核心研发场景。工作区上下文通过本地JSON 文件实现project/team/repo 命名空间自动填充，避免每次调用重复传参，显著提升AI 助手的多步任务执行效率。"
 
-#: src/pages/resume.tsx:147
+#: src/pages/resume.tsx:156
 msgid "Results: 50+ versions in total: LLM pooling, KV Cache-friendly prompts, Function Calling routing, file-persisted sessions, layered Memory and a three-layer safety guard; watchdog liveness probes and WS auto-reconnect ensure long-term stability. The full pipeline of sending instructions from mobile → code writing → Git commit → screenshot feedback → automatic deployment has been run through."
 msgstr "实现效果：累计50+版本：LLM 池化、KV Cache 友好Prompt、Function Calling 路由、文件持久化会话、分层Memory 与三层安全守卫；watchdog 探活与WS 自动重连保障长时稳定，已跑通手机发指令→代码编写→Git 提交→截图反馈→自动部署全链路。"
 
-#: src/pages/resume.tsx:332
+#: src/pages/resume.tsx:341
 msgid "Self Evaluation"
 msgstr "自我评价"
 
-#: src/pages/resume.tsx:254
+#: src/pages/resume.tsx:263
 msgid "Shenzhen New Land Securities Investment Consulting Co., Ltd."
 msgstr "深圳新兰德证券投资咨询有限公司"
 
-#: src/pages/resume.tsx:241
+#: src/pages/resume.tsx:250
 msgid "Standard Chartered Global Business Services Co., Ltd."
 msgstr "渣打环球商业服务有限公司"
 
-#: src/pages/resume.tsx:167
+#: src/pages/resume.tsx:176
 msgid "Tech stack: Node.js · TypeScript · Lerna Monorepo · @modelcontextprotocol/sdk · zod · axios · Vitest"
 msgstr "技术栈：Node.js · TypeScript · Lerna Monorepo · @modelcontextprotocol/sdk · zod · axios · Vitest"
 
-#: src/pages/resume.tsx:150
+#: src/pages/resume.tsx:159
 msgid "Tech stack: Python · DeepSeek · lark-oapi · WebSocket · Git · Process daemon"
 msgstr "技术栈：Python · DeepSeek · lark-oapi · WebSocket · Git · 进程守护"
 
-#: src/pages/resume.tsx:306
+#: src/pages/resume.tsx:315
 msgid "Tencent Computer Systems Co., Ltd. (Internship)"
 msgstr "腾讯计算机系统有限公司（实习）"
 
-#: src/pages/resume.tsx:199
+#: src/pages/resume.tsx:208
 msgid "The internal backend management system of Kyushu Securities, tech stack Umi + React + Antd + TS + Dva. Responsible for pushing article content to the 'Investment Master' App, configuring banner images and landing pages, and implementing dynamic permission assignment and the company's large-screen data visualization dashboard. Connected the data pipeline with the App side, supporting efficient distribution of articles and marketing slots for operations."
 msgstr "九州证券内部后台管理系统，技术栈Umi + React + Antd + TS + Dva。负责向“投资大师”App 推送文章内容、配置Banner 图与落地页，实现权限动态分配与公司大屏数据可视化看板。与App 端打通数据链路，支撑运营侧文章与营销位的高效分发。"
 
-#: src/pages/resume.tsx:326
+#: src/pages/resume.tsx:335
 msgid "Third Prize of the Beijing-Tianjin-Hebei Graduate Information Security Competition"
 msgstr "津京冀研究生信息安全大赛三等奖"
 
-#: src/pages/resume.tsx:59
+#: src/pages/resume.tsx:68
 msgid "Tianjin"
 msgstr "天津市"
 
-#: src/pages/resume.tsx:293
+#: src/pages/resume.tsx:302
 msgid "Tianjin Shiqiao International Logistics Co., Ltd."
 msgstr "天津狮桥国际物流有限公司"
 
-#: src/pages/resume.tsx:297
+#: src/pages/resume.tsx:306
 msgid "Used the React framework, connected with the React Native development of the company's fuel card/fuel station Android and iOS apps, and was responsible for H5 and PC business function implementation."
 msgstr "使用React 框架，对接公司油卡油站Android 与iOS 的React Native 开发，负责H5 与PC 端业务功能实现。"
 
-#: src/pages/resume.tsx:207
+#: src/pages/resume.tsx:216
 msgid "Web PC + App embedded H5, tech stack Webpack + React + Antd + Antd Mobile. Solves the pain point of the cumbersome contract signing process between the company and its customers: the back office initiates a contract → SMS reaches the user → the user visits the H5 link to sign online → data is returned and archived, compatible with both PC and mobile. After its smooth launch it was recognized by the product and business sides, significantly reducing the labor and time cost of contract signing."
 msgstr "Web PC 端+ App 内嵌H5，技术栈Webpack + React + Antd + Antd Mobile。解决公司与客户合同签署流程繁琐的痛点：后台发起合同→短信触达用户→用户访问H5 链接在线签署→数据回传归档，兼容PC 与移动端。顺利上线后得到产品与业务方认可，显著降低合同签署的人力与时间成本。"
 
-#: src/pages/resume.tsx:172
+#: src/pages/resume.tsx:181
 msgid "Webkit Component Library Development"
 msgstr "Webkit 组件库开发"
 
-#: src/pages/resume.tsx:230
+#: src/pages/resume.tsx:239
 msgid "Work and Internship Experience"
 msgstr "工作和实习经历"
 
-#: src/pages/resume.tsx:188
+#: src/pages/resume.tsx:197
 msgid "Workflow Project (coze-flow-test)"
 msgstr "工作流项目（coze-flow-test）"
 
-#: src/pages/resume.tsx:34
+#: src/pages/resume.tsx:43
 msgid "XINHONG WANG"
 msgstr "王欣鸿"
