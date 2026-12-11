@@ -33,7 +33,7 @@ export default function Resume() {
                     src={imageSrc('photoImage')}
                     alt="resume photo"
                 />
-                <header className="bg-resume-blue h-[105px] w-full flex items-center px-14">
+                <header className="bg-resume-blue h-[120px] w-full flex items-center px-14">
                     <h1 className="text-white text-[28px] font-semibold tracking-[0.3em]">
                         <Trans>Personal Resume</Trans>
                     </h1>
@@ -54,10 +54,10 @@ export default function Resume() {
                 <nav className="px-14 grid grid-cols-2 gap-x-10 gap-y-2 text-sm leading-6 pb-4 border-b border-gray-200">
                     <section className="flex items-center">
                         <Image className="resume__img--navnormal" src={imageSrc('birthdayImage')} alt="birth"/>
-                        <span className="ml-2 w-[150px] shrink-0 text-gray-500">
+                        <span className="ml-2 shrink-0 text-gray-500">
                             <Trans>Birthday:</Trans>
                         </span>
-                        <span className="font-medium text-gray-900">1994.10.24</span>
+                        <span className="ml-2 font-medium text-gray-900">1994.10.24</span>
                     </section>
                     <section className="flex items-center">
                         <Image className="resume__img--navnormal" src={imageSrc('addressImage')} alt="address"/>
@@ -70,10 +70,10 @@ export default function Resume() {
                     </section>
                     <section className="flex items-center">
                         <Image className="resume__img--navnormal" src={imageSrc('phoneImage')} alt="phone"/>
-                        <span className="ml-2 w-[150px] shrink-0 text-gray-500">
+                        <span className="ml-2 shrink-0 text-gray-500">
                             <Trans>Phone:</Trans>
                         </span>
-                        <span className="font-medium text-gray-900">17612200673</span>
+                        <span className="ml-2 font-medium text-gray-900">17612200673</span>
                     </section>
                     <section className="flex items-center">
                         <Image className="resume__img--navnormal" src={imageSrc('emailImage')} alt="email"/>
@@ -84,10 +84,10 @@ export default function Resume() {
                     </section>
                     <section className="flex items-center">
                         <Image className="resume__img--navnormal" src={imageSrc('salaryImage')} alt="salary"/>
-                        <span className="ml-2 w-[150px] shrink-0 text-gray-500">
+                        <span className="ml-2 shrink-0 text-gray-500">
                             <Trans>Expected Salary:</Trans>
                         </span>
-                        <span className="font-medium text-gray-900">
+                        <span className="ml-2 font-medium text-gray-900">
                             <Trans>Negotiable</Trans>
                         </span>
                     </section>
@@ -353,7 +353,6 @@ export default function Resume() {
                         </div>
                     </article>
                 </main>
-                <footer className="bg-resume-blue h-[18px]"></footer>
                 </div>
             </div>
         </Layout>

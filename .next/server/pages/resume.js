@@ -272,7 +272,7 @@ function Resume() {
                             alt: "resume photo"
                         }),
                         /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("header", {
-                            className: "bg-resume-blue h-[105px] w-full flex items-center px-14",
+                            className: "bg-resume-blue h-[120px] w-full flex items-center px-14",
                             children: /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("h1", {
                                 className: "text-white text-[28px] font-semibold tracking-[0.3em]",
                                 children: /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx(_lingui_react__WEBPACK_IMPORTED_MODULE_2__.Trans, {
@@ -309,13 +309,13 @@ function Resume() {
                                             alt: "birth"
                                         }),
                                         /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("span", {
-                                            className: "ml-2 w-[150px] shrink-0 text-gray-500",
+                                            className: "ml-2 shrink-0 text-gray-500",
                                             children: /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx(_lingui_react__WEBPACK_IMPORTED_MODULE_2__.Trans, {
                                                 id: "pieVBA"
                                             })
                                         }),
                                         /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("span", {
-                                            className: "font-medium text-gray-900",
+                                            className: "ml-2 font-medium text-gray-900",
                                             children: "1994.10.24"
                                         })
                                     ]
@@ -351,13 +351,13 @@ function Resume() {
                                             alt: "phone"
                                         }),
                                         /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("span", {
-                                            className: "ml-2 w-[150px] shrink-0 text-gray-500",
+                                            className: "ml-2 shrink-0 text-gray-500",
                                             children: /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx(_lingui_react__WEBPACK_IMPORTED_MODULE_2__.Trans, {
                                                 id: "F6p/C4"
                                             })
                                         }),
                                         /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("span", {
-                                            className: "font-medium text-gray-900",
+                                            className: "ml-2 font-medium text-gray-900",
                                             children: "17612200673"
                                         })
                                     ]
@@ -391,13 +391,13 @@ function Resume() {
                                             alt: "salary"
                                         }),
                                         /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("span", {
-                                            className: "ml-2 w-[150px] shrink-0 text-gray-500",
+                                            className: "ml-2 shrink-0 text-gray-500",
                                             children: /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx(_lingui_react__WEBPACK_IMPORTED_MODULE_2__.Trans, {
                                                 id: "l/ycAZ"
                                             })
                                         }),
                                         /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("span", {
-                                            className: "font-medium text-gray-900",
+                                            className: "ml-2 font-medium text-gray-900",
                                             children: /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx(_lingui_react__WEBPACK_IMPORTED_MODULE_2__.Trans, {
                                                 id: "7yjuOk"
                                             })
@@ -976,9 +976,6 @@ function Resume() {
                                     ]
                                 })
                             ]
-                        }),
-                        /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("footer", {
-                            className: "bg-resume-blue h-[18px]"
                         })
                     ]
                 })
