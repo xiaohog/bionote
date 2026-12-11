@@ -61,7 +61,7 @@ function Layout(payload) {
                 children: children
             }),
             /*#__PURE__*/ (0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("footer", {
-                className: "absolute right-4 top-4",
+                className: "absolute right-4 top-4 layout-locale-switch",
                 children: [
                     /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("button", {
                         className: buttonClassName,

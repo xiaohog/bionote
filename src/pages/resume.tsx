@@ -2,8 +2,10 @@ import { GetStaticProps } from "next"
 import { loadCatalog } from "../i18n"
 import { Trans } from "@lingui/macro";
 import { Layout } from "../components/Layout";
+import { ResumeExportToolbar } from "../components/ResumeExportToolbar";
 import Image from "next/image";
 import { imageSrc } from "../utils/image";
+import { useRef } from "react"
 
 
 export const getStaticProps: GetStaticProps = async (ctx) => {
@@ -16,9 +18,16 @@ export const getStaticProps: GetStaticProps = async (ctx) => {
 }
 
 export default function Resume() {
+    const pageRef = useRef<HTMLDivElement>(null)
     return (
         <Layout>
-            <div className="w-full max-w-[794px] mx-auto bg-white shadow-md resume__center--main">
+            <div className="w-full max-w-[794px] mx-auto">
+                <ResumeExportToolbar pageRef={pageRef} />
+                <div
+                    ref={pageRef}
+                    data-resume-page
+                    className="w-full bg-white shadow-md resume__center--main"
+                >
                 <header className="bg-resume-blue h-2 w-full" />
                 <header className="px-14 pt-6 pb-4">
                     <h2 className="text-[26px] font-semibold tracking-wide text-gray-900">
@@ -336,6 +345,7 @@ export default function Resume() {
                     </article>
                 </main>
                 <footer className="bg-resume-blue h-2"></footer>
+                </div>
             </div>
         </Layout>
 

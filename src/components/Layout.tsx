@@ -33,7 +33,7 @@ export function Layout(payload:any) {
 
       <main className="flex w-screen">{children}</main>
 
-      <footer className="absolute right-4 top-4">
+      <footer className="absolute right-4 top-4 layout-locale-switch">
         <button
           className={buttonClassName}
           onClick={() =>
