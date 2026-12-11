@@ -125,23 +125,30 @@ a {
 }
 .resume-export__iframe{
     position: absolute;
-    width: 0;
-    height: 0;
+    left: -10000px;
+    top: 0;
+    width: 794px;
+    height: 1200px;
     border: 0;
     visibility: hidden;
 }
 
+/* 打印专用：末页蓝条贴纸底。spacer 高度由导出时按 A4 分页计算写入内联样式 */
+.resume__footer--print div:last-child{
+    width: 100%;
+}
+
 @media print {
-    /* 工具条、预载 iframe、语言切换按钮不进 PDF */
+    /* 工具条、预载 iframe、语言切换按钮、屏显底条不进 PDF（导出 PDF 与参考模板一致无页底蓝条） */
     .resume-toolbar,
     .resume-export__iframe,
-    .layout-locale-switch {
+    .layout-locale-switch,
+    .resume__footer--screen {
         display: none !important;
     }
     .resume__center--main {
         box-shadow: none !important;
     }
-    html,
     body {
         background: none !important;
     }

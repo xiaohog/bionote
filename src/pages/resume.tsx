@@ -26,7 +26,7 @@ export default function Resume() {
                 <div
                     ref={pageRef}
                     data-resume-page
-                    className="w-full bg-white shadow-md resume__center--main"
+                    className="w-full max-w-[794px] bg-white shadow-md resume__center--main"
                 >
                 <Image
                     className="resume__img--photo"
@@ -353,6 +353,7 @@ export default function Resume() {
                         </div>
                     </article>
                 </main>
+                <footer className="resume__footer--screen bg-resume-blue h-[18px]"></footer>
                 </div>
             </div>
         </Layout>
