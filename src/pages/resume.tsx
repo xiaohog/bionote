@@ -28,7 +28,16 @@ export default function Resume() {
                     data-resume-page
                     className="w-full bg-white shadow-md resume__center--main"
                 >
-                <header className="bg-resume-blue h-2 w-full" />
+                <Image
+                    className="resume__img--photo"
+                    src={imageSrc('photoImage')}
+                    alt="resume photo"
+                />
+                <header className="bg-resume-blue h-[105px] w-full flex items-center px-14">
+                    <h1 className="text-white text-[28px] font-semibold tracking-[0.3em]">
+                        <Trans>Personal Resume</Trans>
+                    </h1>
+                </header>
                 <header className="px-14 pt-6 pb-4">
                     <h2 className="text-[26px] font-semibold tracking-wide text-gray-900">
                         <Trans>
@@ -344,7 +353,7 @@ export default function Resume() {
                         </div>
                     </article>
                 </main>
-                <footer className="bg-resume-blue h-2"></footer>
+                <footer className="bg-resume-blue h-[18px]"></footer>
                 </div>
             </div>
         </Layout>
