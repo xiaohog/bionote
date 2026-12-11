@@ -96,10 +96,10 @@ a {
   height: 156px;
 }
 
-/* 右上角证件照：贴横幅下方约 10px、右缘距页边约 20px */
+/* 右上角证件照：顶边与姓名块内容对齐（横幅 120px + 头部 pt 24px），完全在白底区内 */
 .resume__img--photo{
   position: absolute;
-  top: 115px;
+  top: 144px;
   right: 20px;
   width: 110px;
   height: 136px;

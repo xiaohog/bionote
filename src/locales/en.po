@@ -13,103 +13,103 @@ msgstr ""
 "Language-Team: \n"
 "Plural-Forms: \n"
 
-#: src/pages/resume.tsx:121
+#: src/pages/resume.tsx:123
 msgid "1. Proficient in front-end frameworks and languages such as Vue, React, JavaScript, and ES6+."
 msgstr "1. Proficient in front-end frameworks and languages such as Vue, React, JavaScript, and ES6+."
 
-#: src/pages/resume.tsx:124
+#: src/pages/resume.tsx:126
 msgid "2. Proficient in front-end server-side rendering frameworks such as Next.js, Remix, and Nuxt."
 msgstr "2. Proficient in front-end server-side rendering frameworks such as Next.js, Remix, and Nuxt."
 
-#: src/pages/resume.tsx:245
+#: src/pages/resume.tsx:247
 msgid "2025.03 - Present"
 msgstr "2025.03 - Present"
 
-#: src/pages/resume.tsx:127
+#: src/pages/resume.tsx:129
 msgid "3. Proficient in bundling tools such as Webpack, Vite, and Rspack, and in build optimization."
 msgstr "3. Proficient in bundling tools such as Webpack, Vite, and Rspack, and in build optimization."
 
-#: src/pages/resume.tsx:130
+#: src/pages/resume.tsx:132
 msgid "4. Proficient in using tools such as Git, TAPD, and Jenkins for version control and project release."
 msgstr "4. Proficient in using tools such as Git, TAPD, and Jenkins for version control and project release."
 
-#: src/pages/resume.tsx:133
+#: src/pages/resume.tsx:135
 msgid "5. Capable of Python back-end and LLM application development; familiar with Function Calling, Agent orchestration, WebSocket communication, process daemons and log monitoring; able to independently complete the architecture design and engineering implementation of AI tools."
 msgstr "5. Capable of Python back-end and LLM application development; familiar with Function Calling, Agent orchestration, WebSocket communication, process daemons and log monitoring; able to independently complete the architecture design and engineering implementation of AI tools."
 
-#: src/pages/resume.tsx:192
+#: src/pages/resume.tsx:194
 msgid "A comic creation application based on the Konva framework, providing users with an intuitive and easy-to-use visual editing interface. Core features: free rotation/drag layout of comic characters and scenes, multi-layer management of the comic material library, real-time preview, PNG export and operation history forward/backward. It lets users fully unleash their creativity to create personalized comics, bringing a brand-new low-barrier comic creation experience."
 msgstr "A comic creation application based on the Konva framework, providing users with an intuitive and easy-to-use visual editing interface. Core features: free rotation/drag layout of comic characters and scenes, multi-layer management of the comic material library, real-time preview, PNG export and operation history forward/backward. It lets users fully unleash their creativity to create personalized comics, bringing a brand-new low-barrier comic creation experience."
 
-#: src/pages/resume.tsx:200
+#: src/pages/resume.tsx:202
 msgid "A large-model workflow orchestration PC project, tech stack Vite + Vue3 + TS + Sass + Vue-Flow + Mitt + Element Plus. Reproduces the core workflow orchestration nodes of the Coze official website (large model nodes, knowledge base nodes, text nodes, etc.); the tech stack differs from the official Coze one (the official site uses React + Semi Design + React Flow). Open-sourced: https://github.com/wxh4321/coze-flow-test ; Online preview: https://wxh4321.github.io/coze-flow-test/#/work_flow"
 msgstr "A large-model workflow orchestration PC project, tech stack Vite + Vue3 + TS + Sass + Vue-Flow + Mitt + Element Plus. Reproduces the core workflow orchestration nodes of the Coze official website (large model nodes, knowledge base nodes, text nodes, etc.); the tech stack differs from the official Coze one (the official site uses React + Semi Design + React Flow). Open-sourced: https://github.com/wxh4321/coze-flow-test ; Online preview: https://wxh4321.github.io/coze-flow-test/#/work_flow"
 
-#: src/pages/resume.tsx:150
+#: src/pages/resume.tsx:152
 msgid "A multi-Agent framework personally led: sending a message from the Feishu mobile app drives the PC-side Agent to perform development tasks; iterated to v0.50.21 and running stably."
 msgstr "A multi-Agent framework personally led: sending a message from the Feishu mobile app drives the PC-side Agent to perform development tasks; iterated to v0.50.21 and running stably."
 
-#: src/pages/resume.tsx:189
+#: src/pages/resume.tsx:191
 msgid "AI Comic Canvas"
 msgstr "AI Comic Canvas"
 
-#: src/pages/resume.tsx:213
+#: src/pages/resume.tsx:215
 msgid "Anxin Sign E-contract Signing System"
 msgstr "Anxin Sign E-contract Signing System"
 
-#: src/pages/resume.tsx:167
+#: src/pages/resume.tsx:169
 msgid "As one of the core developers, participated in an enterprise internal MCP (Model Context Protocol) server project, aiming to unify the enterprise R&D toolchain — code hosting, CI/CD, documentation, IM, dependency vulnerability scanning and code quality platforms — into MCP standard tools, so that AI assistants (VS Code Copilot, Claude, etc.) can directly call and execute real business operations. The project has iterated to v2.0.0, containing 9 independently versioned sub-packages, with 11,000+ lines of code."
 msgstr "As one of the core developers, participated in an enterprise internal MCP (Model Context Protocol) server project, aiming to unify the enterprise R&D toolchain — code hosting, CI/CD, documentation, IM, dependency vulnerability scanning and code quality platforms — into MCP standard tools, so that AI assistants (VS Code Copilot, Claude, etc.) can directly call and execute real business operations. The project has iterated to v2.0.0, containing 9 independently versioned sub-packages, with 11,000+ lines of code."
 
-#: src/pages/resume.tsx:58
+#: src/pages/resume.tsx:60
 msgid "Birthday:"
 msgstr "Birthday:"
 
-#: src/pages/resume.tsx:289
+#: src/pages/resume.tsx:291
 msgid "China Electronics Technology Group 15th Research Institute"
 msgstr "China Electronics Technology Group 15th Research Institute"
 
-#: src/pages/resume.tsx:352
+#: src/pages/resume.tsx:354
 msgid "Climbing mountains, running, swimming"
 msgstr "Climbing mountains, running, swimming"
 
-#: src/pages/resume.tsx:65
+#: src/pages/resume.tsx:67
 msgid "Current Residence:"
 msgstr "Current Residence:"
 
-#: src/pages/resume.tsx:153
+#: src/pages/resume.tsx:155
 msgid "Design: a three-layer architecture of \"Master Agent + Communication Agent + Professional Agents\": the Master is responsible for understanding, scheduling and task decomposition, with a built-in Agent factory that creates Agents dynamically at runtime; Comm handles screenshot feedback; professional Agents such as Dev register on demand. The Feishu long connection removes the need for public network mapping, and a daemon process plus Git tags achieve automatic rollback on crash."
 msgstr "Design: a three-layer architecture of \"Master Agent + Communication Agent + Professional Agents\": the Master is responsible for understanding, scheduling and task decomposition, with a built-in Agent factory that creates Agents dynamically at runtime; Comm handles screenshot feedback; professional Agents such as Dev register on demand. The Feishu long connection removes the need for public network mapping, and a daemon process plus Git tags achieve automatic rollback on crash."
 
-#: src/pages/resume.tsx:170
+#: src/pages/resume.tsx:172
 msgid "Design: Lerna Monorepo architecture splitting 9 packages by business domain — core (MCP infrastructure and server factory abstraction layer), ado (code and workflows, 60+ tools), confluence (document management), messaging (Outlook email + Teams messages), nexus (dependency vulnerability scanning and automatic fixing), sonar (code quality analysis), ado-upload-app (embedded file upload UI), unified (unified entry aggregating multi-package tools), and shared-tests (public test utilities). The core package extracts the MCP server factory, configuration loading and Zod parameter validation logic, so sub-packages only care about business tool registration, maximizing reuse. The unified entry package aggregates the tools of all sub-packages and exposes a single MCP server externally; users install it into VS Code/VS Code Insiders with one click via stdio mode."
 msgstr "Design: Lerna Monorepo architecture splitting 9 packages by business domain — core (MCP infrastructure and server factory abstraction layer), ado (code and workflows, 60+ tools), confluence (document management), messaging (Outlook email + Teams messages), nexus (dependency vulnerability scanning and automatic fixing), sonar (code quality analysis), ado-upload-app (embedded file upload UI), unified (unified entry aggregating multi-package tools), and shared-tests (public test utilities). The core package extracts the MCP server factory, configuration loading and Zod parameter validation logic, so sub-packages only care about business tool registration, maximizing reuse. The unified entry package aggregates the tools of all sub-packages and exposes a single MCP server externally; users install it into VS Code/VS Code Insiders with one click via stdio mode."
 
-#: src/pages/resume.tsx:319
+#: src/pages/resume.tsx:321
 msgid "Designed and implemented a JavaScript obfuscation system, distinguished malicious sliding trajectories and automaton malicious logins based on machine learning, and developed H5 and PC features using React."
 msgstr "Designed and implemented a JavaScript obfuscation system, distinguished malicious sliding trajectories and automaton malicious logins based on machine learning, and developed H5 and PC features using React."
 
-#: src/pages/resume.tsx:111
+#: src/pages/resume.tsx:113
 msgid "Education: Bachelor's Degree"
 msgstr "Education: Bachelor's Degree"
 
-#: src/pages/resume.tsx:105
+#: src/pages/resume.tsx:107
 msgid "Education: Master's Degree"
 msgstr "Education: Master's Degree"
 
-#: src/pages/resume.tsx:98
+#: src/pages/resume.tsx:100
 msgid "Educational Background"
 msgstr "Educational Background"
 
-#: src/pages/resume.tsx:81
+#: src/pages/resume.tsx:83
 msgid "Email:"
 msgstr "Email:"
 
-#: src/pages/resume.tsx:164
+#: src/pages/resume.tsx:166
 msgid "Enterprise MCP Toolchain (SC Node MCP)"
 msgstr "Enterprise MCP Toolchain (SC Node MCP)"
 
-#: src/pages/resume.tsx:88
+#: src/pages/resume.tsx:90
 msgid "Expected Salary:"
 msgstr "Expected Salary:"
 
@@ -121,67 +121,67 @@ msgstr "Export Chinese Resume PDF"
 msgid "Export English Resume PDF"
 msgstr "Export English Resume PDF"
 
-#: src/pages/resume.tsx:344
+#: src/pages/resume.tsx:346
 msgid "Front-end engineering experience across finance, securities and internet industries, with the ability to build a front-end engineering system and component libraries from 0 to 1. In recent years, actively exploring the AI Agent direction, independently designed and implemented a multi-Agent collaboration system, with practical experience in productizing and engineeringizing LLM capabilities. I maintain strong curiosity about new technologies, am good at turning cutting-edge technologies into implementable engineering solutions, have strong stress resistance, and love teamwork."
 msgstr "Front-end engineering experience across finance, securities and internet industries, with the ability to build a front-end engineering system and component libraries from 0 to 1. In recent years, actively exploring the AI Agent direction, independently designed and implemented a multi-Agent collaboration system, with practical experience in productizing and engineeringizing LLM capabilities. I maintain strong curiosity about new technologies, am good at turning cutting-edge technologies into implementable engineering solutions, have strong stress resistance, and love teamwork."
 
-#: src/pages/resume.tsx:326
+#: src/pages/resume.tsx:328
 msgid "Honors and Awards"
 msgstr "Honors and Awards"
 
-#: src/pages/resume.tsx:221
+#: src/pages/resume.tsx:223
 msgid "Hybrid APP and H5 Development"
 msgstr "Hybrid APP and H5 Development"
 
-#: src/pages/resume.tsx:349
+#: src/pages/resume.tsx:351
 msgid "Interests"
 msgstr "Interests"
 
-#: src/pages/resume.tsx:331
+#: src/pages/resume.tsx:333
 msgid "Intermediate Software Designer Certificate"
 msgstr "Intermediate Software Designer Certificate"
 
-#: src/pages/resume.tsx:205
+#: src/pages/resume.tsx:207
 msgid "Investment Master Backend Management System"
 msgstr "Investment Master Backend Management System"
 
-#: src/pages/resume.tsx:48
+#: src/pages/resume.tsx:50
 msgid "Job Intention: Front-end Development / AI Application Development"
 msgstr "Job Intention: Front-end Development / AI Application Development"
 
-#: src/pages/resume.tsx:276
+#: src/pages/resume.tsx:278
 msgid "Kyushu Securities Co., Ltd."
 msgstr "Kyushu Securities Co., Ltd."
 
-#: src/pages/resume.tsx:232
+#: src/pages/resume.tsx:234
 msgid "Kyushu Securities' internal financial-report WeChat official account, the Aitougu Mini Program and the JRJ Mini Program (all based on Uniapp multi-platform publishing). The Aitougu Mini Program focused on integrating the WeChat Pay module, realizing the implementation of fund/stock/financial-news businesses in the Mini Program ecosystem."
 msgstr "Kyushu Securities' internal financial-report WeChat official account, the Aitougu Mini Program and the JRJ Mini Program (all based on Uniapp multi-platform publishing). The Aitougu Mini Program focused on integrating the WeChat Pay module, realizing the implementation of fund/stock/financial-news businesses in the Mini Program ecosystem."
 
-#: src/pages/resume.tsx:224
+#: src/pages/resume.tsx:226
 msgid "Led the H5 page development and maintenance of multiple financial Apps: Yinglibao App (HangSeng Light multi-platform publishing), Aitougu App and JRJ App (Vue3 + Vite + Vant), and Investment Master App (Vue2 + Webpack + Vant). Covered the display and interaction of business scenarios such as funds, stocks and financial news, deeply integrated with native App capabilities."
 msgstr "Led the H5 page development and maintenance of multiple financial Apps: Yinglibao App (HangSeng Light multi-platform publishing), Aitougu App and JRJ App (Vue3 + Vite + Vant), and Investment Master App (Vue2 + Webpack + Vant). Covered the display and interaction of business scenarios such as funds, stocks and financial news, deeply integrated with native App capabilities."
 
-#: src/pages/resume.tsx:109
+#: src/pages/resume.tsx:111
 msgid "Liaoning Technical University"
 msgstr "Liaoning Technical University"
 
-#: src/pages/resume.tsx:293
+#: src/pages/resume.tsx:295
 msgid "Mainly used the React and Vue frameworks, connected with the company's military-industrial projects, and developed EChart visualization views and PC/mobile web pages."
 msgstr "Mainly used the React and Vue frameworks, connected with the company's military-industrial projects, and developed EChart visualization views and PC/mobile web pages."
 
-#: src/pages/resume.tsx:104
+#: src/pages/resume.tsx:106
 msgid "Major: Computer Technology"
 msgstr "Major: Computer Technology"
 
-#: src/pages/resume.tsx:110
+#: src/pages/resume.tsx:112
 msgid "Major: Software Engineering"
 msgstr "Major: Software Engineering"
 
-#: src/pages/resume.tsx:229
+#: src/pages/resume.tsx:231
 msgid "Mini Program Development"
 msgstr "Mini Program Development"
 
-#: src/pages/resume.tsx:147
+#: src/pages/resume.tsx:149
 msgid "Multi-Agent Collaboration System (Team-Agent)"
 msgstr "Multi-Agent Collaboration System (Team-Agent)"
 
@@ -197,118 +197,118 @@ msgstr "my vercel web"
 msgid "My Website"
 msgstr "My Website"
 
-#: src/pages/resume.tsx:103
+#: src/pages/resume.tsx:105
 msgid "Nankai University"
 msgstr "Nankai University"
 
-#: src/pages/resume.tsx:91
+#: src/pages/resume.tsx:93
 msgid "Negotiable"
 msgstr "Negotiable"
 
-#: src/pages/resume.tsx:143
+#: src/pages/resume.tsx:145
 msgid "Note: (sorted from most recent)"
 msgstr "Note: (sorted from most recent)"
 
-#: src/pages/resume.tsx:38
+#: src/pages/resume.tsx:40
 msgid "Personal Resume"
 msgstr "Personal Resume"
 
-#: src/pages/resume.tsx:74
+#: src/pages/resume.tsx:76
 msgid "Phone:"
 msgstr "Phone:"
 
-#: src/pages/resume.tsx:117
+#: src/pages/resume.tsx:119
 msgid "Professional Skills"
 msgstr "Professional Skills"
 
-#: src/pages/resume.tsx:139
+#: src/pages/resume.tsx:141
 msgid "Project Experience"
 msgstr "Project Experience"
 
-#: src/pages/resume.tsx:184
+#: src/pages/resume.tsx:186
 msgid "Responsible for maintaining and developing the base component library of the Standard Chartered Group service bench public service platform, developing Web Component components based on the Lit framework, serving the entire group's plugin team. Unified the group's front-end UI standards and interaction experience, improving cross-business-line component reuse."
 msgstr "Responsible for maintaining and developing the base component library of the Standard Chartered Group service bench public service platform, developing Web Component components based on the Lit framework, serving the entire group's plugin team. Unified the group's front-end UI standards and interaction experience, improving cross-business-line component reuse."
 
-#: src/pages/resume.tsx:267
+#: src/pages/resume.tsx:269
 msgid "Responsible for the development and maintenance of the company's fund department Yinglibao App (Vue, React), and participated in the development of JRJ AI department related businesses."
 msgstr "Responsible for the development and maintenance of the company's fund department Yinglibao App (Vue, React), and participated in the development of JRJ AI department related businesses."
 
-#: src/pages/resume.tsx:280
+#: src/pages/resume.tsx:282
 msgid "Responsible for the development and maintenance of the company's Investment Master related front-end projects, PC project (React) template building, backend project (NestJS) framework building, and Uniapp Mini Program development."
 msgstr "Responsible for the development and maintenance of the company's Investment Master related front-end projects, PC project (React) template building, backend project (NestJS) framework building, and Uniapp Mini Program development."
 
-#: src/pages/resume.tsx:254
+#: src/pages/resume.tsx:256
 msgid "Responsible for the development of the Service Bench public platform component library and basic project maintenance, developing Web Component components based on the Lit framework, serving the entire group's Plugin team; meanwhile, as one of the core developers, participated in the enterprise MCP toolchain project (SC Node MCP, see the 'Project Experience' section)."
 msgstr "Responsible for the development of the Service Bench public platform component library and basic project maintenance, developing Web Component components based on the Lit framework, serving the entire group's Plugin team; meanwhile, as one of the core developers, participated in the enterprise MCP toolchain project (SC Node MCP, see the 'Project Experience' section)."
 
-#: src/pages/resume.tsx:173
+#: src/pages/resume.tsx:175
 msgid "Results: 104 MCP tools and 103 prompt templates delivered in total, covering core R&D scenarios: Azure DevOps work items (26) / code repositories (20) / Pipelines (12) / Sprints (8) / Test Plans (9), automated PR Review (4, with AI review comments posted directly to PR code lines), Confluence documents (6), SonarQube code quality (6), Nexus IQ dependency vulnerability scanning and automatic fixing (2), email and Teams messages (2), workspace context management (4), etc. Workspace context uses local JSON files to auto-fill project/team/repo namespaces, avoiding repeated parameter passing on each call and significantly improving the multi-step task efficiency of AI assistants."
 msgstr "Results: 104 MCP tools and 103 prompt templates delivered in total, covering core R&D scenarios: Azure DevOps work items (26) / code repositories (20) / Pipelines (12) / Sprints (8) / Test Plans (9), automated PR Review (4, with AI review comments posted directly to PR code lines), Confluence documents (6), SonarQube code quality (6), Nexus IQ dependency vulnerability scanning and automatic fixing (2), email and Teams messages (2), workspace context management (4), etc. Workspace context uses local JSON files to auto-fill project/team/repo namespaces, avoiding repeated parameter passing on each call and significantly improving the multi-step task efficiency of AI assistants."
 
-#: src/pages/resume.tsx:156
+#: src/pages/resume.tsx:158
 msgid "Results: 50+ versions in total: LLM pooling, KV Cache-friendly prompts, Function Calling routing, file-persisted sessions, layered Memory and a three-layer safety guard; watchdog liveness probes and WS auto-reconnect ensure long-term stability. The full pipeline of sending instructions from mobile → code writing → Git commit → screenshot feedback → automatic deployment has been run through."
 msgstr "Results: 50+ versions in total: LLM pooling, KV Cache-friendly prompts, Function Calling routing, file-persisted sessions, layered Memory and a three-layer safety guard; watchdog liveness probes and WS auto-reconnect ensure long-term stability. The full pipeline of sending instructions from mobile → code writing → Git commit → screenshot feedback → automatic deployment has been run through."
 
-#: src/pages/resume.tsx:341
+#: src/pages/resume.tsx:343
 msgid "Self Evaluation"
 msgstr "Self Evaluation"
 
-#: src/pages/resume.tsx:263
+#: src/pages/resume.tsx:265
 msgid "Shenzhen New Land Securities Investment Consulting Co., Ltd."
 msgstr "Shenzhen New Land Securities Investment Consulting Co., Ltd."
 
-#: src/pages/resume.tsx:250
+#: src/pages/resume.tsx:252
 msgid "Standard Chartered Global Business Services Co., Ltd."
 msgstr "Standard Chartered Global Business Services Co., Ltd."
 
-#: src/pages/resume.tsx:176
+#: src/pages/resume.tsx:178
 msgid "Tech stack: Node.js · TypeScript · Lerna Monorepo · @modelcontextprotocol/sdk · zod · axios · Vitest"
 msgstr "Tech stack: Node.js · TypeScript · Lerna Monorepo · @modelcontextprotocol/sdk · zod · axios · Vitest"
 
-#: src/pages/resume.tsx:159
+#: src/pages/resume.tsx:161
 msgid "Tech stack: Python · DeepSeek · lark-oapi · WebSocket · Git · Process daemon"
 msgstr "Tech stack: Python · DeepSeek · lark-oapi · WebSocket · Git · Process daemon"
 
-#: src/pages/resume.tsx:315
+#: src/pages/resume.tsx:317
 msgid "Tencent Computer Systems Co., Ltd. (Internship)"
 msgstr "Tencent Computer Systems Co., Ltd. (Internship)"
 
-#: src/pages/resume.tsx:208
+#: src/pages/resume.tsx:210
 msgid "The internal backend management system of Kyushu Securities, tech stack Umi + React + Antd + TS + Dva. Responsible for pushing article content to the 'Investment Master' App, configuring banner images and landing pages, and implementing dynamic permission assignment and the company's large-screen data visualization dashboard. Connected the data pipeline with the App side, supporting efficient distribution of articles and marketing slots for operations."
 msgstr "The internal backend management system of Kyushu Securities, tech stack Umi + React + Antd + TS + Dva. Responsible for pushing article content to the 'Investment Master' App, configuring banner images and landing pages, and implementing dynamic permission assignment and the company's large-screen data visualization dashboard. Connected the data pipeline with the App side, supporting efficient distribution of articles and marketing slots for operations."
 
-#: src/pages/resume.tsx:335
+#: src/pages/resume.tsx:337
 msgid "Third Prize of the Beijing-Tianjin-Hebei Graduate Information Security Competition"
 msgstr "Third Prize of the Beijing-Tianjin-Hebei Graduate Information Security Competition"
 
-#: src/pages/resume.tsx:68
+#: src/pages/resume.tsx:70
 msgid "Tianjin"
 msgstr "Tianjin"
 
-#: src/pages/resume.tsx:302
+#: src/pages/resume.tsx:304
 msgid "Tianjin Shiqiao International Logistics Co., Ltd."
 msgstr "Tianjin Shiqiao International Logistics Co., Ltd."
 
-#: src/pages/resume.tsx:306
+#: src/pages/resume.tsx:308
 msgid "Used the React framework, connected with the React Native development of the company's fuel card/fuel station Android and iOS apps, and was responsible for H5 and PC business function implementation."
 msgstr "Used the React framework, connected with the React Native development of the company's fuel card/fuel station Android and iOS apps, and was responsible for H5 and PC business function implementation."
 
-#: src/pages/resume.tsx:216
+#: src/pages/resume.tsx:218
 msgid "Web PC + App embedded H5, tech stack Webpack + React + Antd + Antd Mobile. Solves the pain point of the cumbersome contract signing process between the company and its customers: the back office initiates a contract → SMS reaches the user → the user visits the H5 link to sign online → data is returned and archived, compatible with both PC and mobile. After its smooth launch it was recognized by the product and business sides, significantly reducing the labor and time cost of contract signing."
 msgstr "Web PC + App embedded H5, tech stack Webpack + React + Antd + Antd Mobile. Solves the pain point of the cumbersome contract signing process between the company and its customers: the back office initiates a contract → SMS reaches the user → the user visits the H5 link to sign online → data is returned and archived, compatible with both PC and mobile. After its smooth launch it was recognized by the product and business sides, significantly reducing the labor and time cost of contract signing."
 
-#: src/pages/resume.tsx:181
+#: src/pages/resume.tsx:183
 msgid "Webkit Component Library Development"
 msgstr "Webkit Component Library Development"
 
-#: src/pages/resume.tsx:239
+#: src/pages/resume.tsx:241
 msgid "Work and Internship Experience"
 msgstr "Work and Internship Experience"
 
-#: src/pages/resume.tsx:197
+#: src/pages/resume.tsx:199
 msgid "Workflow Project (coze-flow-test)"
 msgstr "Workflow Project (coze-flow-test)"
 
-#: src/pages/resume.tsx:43
+#: src/pages/resume.tsx:45
 msgid "XINHONG WANG"
 msgstr "XINHONG WANG"

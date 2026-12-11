@@ -234,8 +234,11 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _utils_image__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(2524);
 /* harmony import */ var react__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(6689);
 /* harmony import */ var react__WEBPACK_IMPORTED_MODULE_7___default = /*#__PURE__*/__webpack_require__.n(react__WEBPACK_IMPORTED_MODULE_7__);
+/* harmony import */ var next_router__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(1853);
+/* harmony import */ var next_router__WEBPACK_IMPORTED_MODULE_8___default = /*#__PURE__*/__webpack_require__.n(next_router__WEBPACK_IMPORTED_MODULE_8__);
 var __webpack_async_dependencies__ = __webpack_handle_async_dependencies__([_i18n__WEBPACK_IMPORTED_MODULE_1__, _lingui_react__WEBPACK_IMPORTED_MODULE_2__, _components_Layout__WEBPACK_IMPORTED_MODULE_3__, _components_ResumeExportToolbar__WEBPACK_IMPORTED_MODULE_4__]);
 ([_i18n__WEBPACK_IMPORTED_MODULE_1__, _lingui_react__WEBPACK_IMPORTED_MODULE_2__, _components_Layout__WEBPACK_IMPORTED_MODULE_3__, _components_ResumeExportToolbar__WEBPACK_IMPORTED_MODULE_4__] = __webpack_async_dependencies__.then ? (await __webpack_async_dependencies__)() : __webpack_async_dependencies__);
+
 
 
 
@@ -254,6 +257,7 @@ const getStaticProps = async (ctx)=>{
 };
 function Resume() {
     const pageRef = (0,react__WEBPACK_IMPORTED_MODULE_7__.useRef)(null);
+    const { locale } = (0,next_router__WEBPACK_IMPORTED_MODULE_8__.useRouter)();
     return /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx(_components_Layout__WEBPACK_IMPORTED_MODULE_3__/* .Layout */ .A, {
         children: /*#__PURE__*/ (0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", {
             className: "w-full max-w-[794px] mx-auto",
@@ -274,7 +278,7 @@ function Resume() {
                         /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("header", {
                             className: "bg-resume-blue h-[120px] w-full flex items-center px-14",
                             children: /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("h1", {
-                                className: "text-white text-[28px] font-semibold tracking-[0.3em]",
+                                className: `text-white text-[28px] font-semibold ${locale === "zh" ? "tracking-[0.3em]" : "tracking-[0.06em]"}`,
                                 children: /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx(_lingui_react__WEBPACK_IMPORTED_MODULE_2__.Trans, {
                                     id: "mco0Ps"
                                 })
