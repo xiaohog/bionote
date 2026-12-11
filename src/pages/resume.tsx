@@ -52,10 +52,10 @@ export default function Resume() {
                     </section>
                     <section className="flex items-center">
                         <Image className="resume__img--navnormal" src={imageSrc('addressImage')} alt="address"/>
-                        <span className="ml-2 w-[150px] shrink-0 text-gray-500">
+                        <span className="ml-2 shrink-0 text-gray-500">
                             <Trans>Current Residence:</Trans>
                         </span>
-                        <span className="font-medium text-gray-900">
+                        <span className="ml-2 font-medium text-gray-900">
                             <Trans>Beijing</Trans>
                         </span>
                     </section>
@@ -68,10 +68,10 @@ export default function Resume() {
                     </section>
                     <section className="flex items-center">
                         <Image className="resume__img--navnormal" src={imageSrc('emailImage')} alt="email"/>
-                        <span className="ml-2 w-[150px] shrink-0 text-gray-500">
+                        <span className="ml-2 shrink-0 text-gray-500">
                             <Trans>Email:</Trans>
                         </span>
-                        <span className="font-medium text-gray-900">2522202958@qq.com</span>
+                        <span className="ml-2 font-medium text-gray-900">2522202958@qq.com</span>
                     </section>
                     <section className="flex items-center">
                         <Image className="resume__img--navnormal" src={imageSrc('salaryImage')} alt="salary"/>
