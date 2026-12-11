@@ -355,7 +355,7 @@ export default function Resume() {
                         </div>
                     </article>
                 </main>
-                <footer className="resume__footer--screen bg-resume-blue h-[18px]"></footer>
+                <footer className="resume__footer--screen bg-resume-blue h-[120px]"></footer>
                 </div>
             </div>
         </Layout>
