@@ -326,7 +326,7 @@ function Resume() {
                                         /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("span", {
                                             className: "ml-2 font-medium text-gray-900",
                                             children: /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx(_lingui_react__WEBPACK_IMPORTED_MODULE_2__.Trans, {
-                                                id: "FfTPYr"
+                                                id: "Y4kdM6"
                                             })
                                         })
                                     ]

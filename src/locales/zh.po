@@ -59,10 +59,6 @@ msgstr "安心签电子合同签署系统"
 msgid "As one of the core developers, participated in an enterprise internal MCP (Model Context Protocol) server project, aiming to unify the enterprise R&D toolchain — code hosting, CI/CD, documentation, IM, dependency vulnerability scanning and code quality platforms — into MCP standard tools, so that AI assistants (VS Code Copilot, Claude, etc.) can directly call and execute real business operations. The project has iterated to v2.0.0, containing 9 independently versioned sub-packages, with 11,000+ lines of code."
 msgstr "作为核心开发者之一参与的企业内部MCP（Model Context Protocol）服务器项目，目标是把企业研发工具链——代码托管、CI/CD、文档、IM、依赖漏洞扫描、代码质量平台——统一封装为MCP 标准工具，让AI 助手（VS Code Copilot、Claude 等）能直接调用执行真实业务操作。项目当前迭代至v2.0.0 版本，包含9 个独立版本化子包，代码量1.1 万+行。"
 
-#: src/pages/resume.tsx:59
-msgid "Beijing"
-msgstr "北京市"
-
 #: src/pages/resume.tsx:49
 msgid "Birthday:"
 msgstr "生日："
@@ -191,10 +187,6 @@ msgstr "多Agent 协作系统(Team-Agent)"
 msgid "My Resume"
 msgstr "我的简历"
 
-#: src/pages/resume.tsx:24
-#~ msgid "MY RESUME"
-#~ msgstr "个人简历"
-
 #: src/components/Layout.tsx:22
 msgid "my vercel web"
 msgstr "我的简历站"
@@ -282,6 +274,10 @@ msgstr "九州证券内部后台管理系统，技术栈Umi + React + Antd + TS 
 #: src/pages/resume.tsx:326
 msgid "Third Prize of the Beijing-Tianjin-Hebei Graduate Information Security Competition"
 msgstr "津京冀研究生信息安全大赛三等奖"
+
+#: src/pages/resume.tsx:59
+msgid "Tianjin"
+msgstr "天津市"
 
 #: src/pages/resume.tsx:293
 msgid "Tianjin Shiqiao International Logistics Co., Ltd."

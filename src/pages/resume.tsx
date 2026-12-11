@@ -56,7 +56,7 @@ export default function Resume() {
                             <Trans>Current Residence:</Trans>
                         </span>
                         <span className="ml-2 font-medium text-gray-900">
-                            <Trans>Beijing</Trans>
+                            <Trans>Tianjin</Trans>
                         </span>
                     </section>
                     <section className="flex items-center">

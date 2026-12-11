@@ -13,45 +13,17 @@ msgstr ""
 "Language-Team: \n"
 "Plural-Forms: \n"
 
-#: src/pages/resume.tsx:65
-#~ msgid "0086-17612200673"
-#~ msgstr ""
-
 #: src/pages/resume.tsx:112
 msgid "1. Proficient in front-end frameworks and languages such as Vue, React, JavaScript, and ES6+."
 msgstr ""
-
-#: src/pages/resume.tsx:163
-#~ msgid "1) The H5 interface implementation method of the Investment Master app is webpack+vue2+vant+ts+echart. Used for displaying master articles and company's funds and stocks, mixed with the native display of the app, such as a single page, has a native tabs, and detailed information of H5 below. The frequently changing content is developed using H5, while other parts are developed using native development. The final effect is to complete the daily maintenance and business iteration of the Investment Master app, improve the app's click through rate and user traffic, and assist in app updates and upgrades."
-#~ msgstr ""
 
 #: src/pages/resume.tsx:115
 msgid "2. Proficient in front-end server-side rendering frameworks such as Next.js, Remix, and Nuxt."
 msgstr ""
 
-#: src/pages/resume.tsx:168
-#~ msgid "2) The development of the YLB app and H5 page is achieved through the Hang Seng Light packaging tool for multi platform publishing, similar to Uniapp. The main development techniques are vue2+less+atomized CSS+light (webpack). A component package for H5 communication with the app has been developed, making the interface and user experience of the app more user-friendly. The final result, app7.0, was launched and received recognition from leaders and colleagues."
-#~ msgstr ""
-
-#: src/pages/resume.tsx:97
-#~ msgid "2017.09-2019.06"
-#~ msgstr ""
-
-#: src/pages/resume.tsx:222
-#~ msgid "2021.10—2023.11"
-#~ msgstr ""
-
-#: src/pages/resume.tsx:236
-#~ msgid "2023.12—NOW"
-#~ msgstr ""
-
 #: src/pages/resume.tsx:236
 msgid "2025.03 - Present"
 msgstr ""
-
-#: src/pages/resume.tsx:74
-#~ msgid "2522202958@qq.com"
-#~ msgstr ""
 
 #: src/pages/resume.tsx:118
 msgid "3. Proficient in bundling tools such as Webpack, Vite, and Rspack, and in build optimization."
@@ -85,16 +57,8 @@ msgstr ""
 msgid "Anxin Sign E-contract Signing System"
 msgstr ""
 
-#: src/pages/resume.tsx:140
-#~ msgid "Anxin Sign System"
-#~ msgstr ""
-
 #: src/pages/resume.tsx:158
 msgid "As one of the core developers, participated in an enterprise internal MCP (Model Context Protocol) server project, aiming to unify the enterprise R&D toolchain — code hosting, CI/CD, documentation, IM, dependency vulnerability scanning and code quality platforms — into MCP standard tools, so that AI assistants (VS Code Copilot, Claude, etc.) can directly call and execute real business operations. The project has iterated to v2.0.0, containing 9 independently versioned sub-packages, with 11,000+ lines of code."
-msgstr ""
-
-#: src/pages/resume.tsx:59
-msgid "Beijing"
 msgstr ""
 
 #: src/pages/resume.tsx:49
@@ -109,17 +73,9 @@ msgstr ""
 msgid "Climbing mountains, running, swimming"
 msgstr ""
 
-#: src/pages/resume.tsx:262
-#~ msgid "Climbing mountains, running, swimming, playing basketball, and playing WANG ZHE RONG YAO mobile games"
-#~ msgstr ""
-
 #: src/pages/resume.tsx:56
 msgid "Current Residence:"
 msgstr ""
-
-#: src/pages/resume.tsx:190
-#~ msgid "Design and implement a JavaScript obfuscation system, machine learning to distinguish malicious sliding trajectories, such as automata malicious login, etc. Develop websites using the React JS framework, including H5 and PC functionality implementation."
-#~ msgstr ""
 
 #: src/pages/resume.tsx:144
 msgid "Design: a three-layer architecture of \"Master Agent + Communication Agent + Professional Agents\": the Master is responsible for understanding, scheduling and task decomposition, with a built-in Agent factory that creates Agents dynamically at runtime; Comm handles screenshot feedback; professional Agents such as Dev register on demand. The Feishu long connection removes the need for public network mapping, and a daemon process plus Git tags achieve automatic rollback on crash."
@@ -133,10 +89,6 @@ msgstr ""
 msgid "Designed and implemented a JavaScript obfuscation system, distinguished malicious sliding trajectories and automaton malicious logins based on machine learning, and developed H5 and PC features using React."
 msgstr ""
 
-#: src/pages/resume.tsx:83
-#~ msgid "discuss personally"
-#~ msgstr ""
-
 #: src/pages/resume.tsx:102
 msgid "Education: Bachelor's Degree"
 msgstr ""
@@ -144,10 +96,6 @@ msgstr ""
 #: src/pages/resume.tsx:96
 msgid "Education: Master's Degree"
 msgstr ""
-
-#: src/pages/resume.tsx:100
-#~ msgid "Education:Postgraduate"
-#~ msgstr ""
 
 #: src/pages/resume.tsx:89
 msgid "Educational Background"
@@ -185,18 +133,6 @@ msgstr ""
 msgid "Hybrid APP and H5 Development"
 msgstr ""
 
-#: src/pages/resume.tsx:160
-#~ msgid "Hybrid APP development"
-#~ msgstr ""
-
-#: src/pages/resume.tsx:254
-#~ msgid "I have strong professional abilities, a spirit of exploration, a wide range of interests in daily life, strong ability to withstand pressure, and am good at teamwork."
-#~ msgstr ""
-
-#: src/pages/resume.tsx:259
-#~ msgid "Interest"
-#~ msgstr ""
-
 #: src/pages/resume.tsx:340
 msgid "Interests"
 msgstr ""
@@ -212,14 +148,6 @@ msgstr ""
 #: src/pages/resume.tsx:39
 msgid "Job Intention: Front-end Development / AI Application Development"
 msgstr ""
-
-#: src/pages/resume.tsx:36
-#~ msgid "Job Intention: Front-end Development Engineer"
-#~ msgstr ""
-
-#: src/pages/resume.tsx:225
-#~ msgid "Kyushu Securities Co., Ltd"
-#~ msgstr ""
 
 #: src/pages/resume.tsx:267
 msgid "Kyushu Securities Co., Ltd."
@@ -241,10 +169,6 @@ msgstr ""
 msgid "Mainly used the React and Vue frameworks, connected with the company's military-industrial projects, and developed EChart visualization views and PC/mobile web pages."
 msgstr ""
 
-#: src/pages/resume.tsx:216
-#~ msgid "Mainly using the Reactjs and Vuejs frameworks, developing echart views, docking with company military projects, and developing PC and mobile web pages."
-#~ msgstr ""
-
 #: src/pages/resume.tsx:95
 msgid "Major: Computer Technology"
 msgstr ""
@@ -264,10 +188,6 @@ msgstr ""
 #: src/pages/index.tsx:25
 msgid "My Resume"
 msgstr ""
-
-#: src/pages/resume.tsx:24
-#~ msgid "MY RESUME"
-#~ msgstr ""
 
 #: src/components/Layout.tsx:22
 msgid "my vercel web"
@@ -297,37 +217,13 @@ msgstr ""
 msgid "Professional Skills"
 msgstr ""
 
-#: src/pages/resume.tsx:110
-#~ msgid "Proficient in front-end frameworks and syntax such as Vue, React, JavaScript, and ES6 syntax."
-#~ msgstr ""
-
-#: src/pages/resume.tsx:113
-#~ msgid "Proficient in using Linux system environment and setting up front-end related server environment and fixing front-end server issues."
-#~ msgstr ""
-
-#: src/pages/resume.tsx:119
-#~ msgid "Proficient in using version control tools and release tools such as Git, Tapd, Jenkins, etc. for project progress control."
-#~ msgstr ""
-
-#: src/pages/resume.tsx:116
-#~ msgid "Proficient in webpack, vite, NextJS and other packaging tools."
-#~ msgstr ""
-
 #: src/pages/resume.tsx:130
 msgid "Project Experience"
 msgstr ""
 
-#: src/pages/resume.tsx:130
-#~ msgid "Recent open source projects"
-#~ msgstr ""
-
 #: src/pages/resume.tsx:175
 msgid "Responsible for maintaining and developing the base component library of the Standard Chartered Group service bench public service platform, developing Web Component components based on the Lit framework, serving the entire group's plugin team. Unified the group's front-end UI standards and interaction experience, improving cross-business-line component reuse."
 msgstr ""
-
-#: src/pages/resume.tsx:229
-#~ msgid "Responsible for the development and maintenance of front-end projects related to the company's investment master, as well as the construction of PC project (reactjs) templates, back-end project (nestjs) frameworks, and development of uniapp mini programs."
-#~ msgstr ""
 
 #: src/pages/resume.tsx:258
 msgid "Responsible for the development and maintenance of the company's fund department Yinglibao App (Vue, React), and participated in the development of JRJ AI department related businesses."
@@ -336,10 +232,6 @@ msgstr ""
 #: src/pages/resume.tsx:271
 msgid "Responsible for the development and maintenance of the company's Investment Master related front-end projects, PC project (React) template building, backend project (NestJS) framework building, and Uniapp Mini Program development."
 msgstr ""
-
-#: src/pages/resume.tsx:243
-#~ msgid "Responsible for the development and maintenance of the YLB app for the company's fund department, with the main technology stack being Vue, and collaborating with developers from the JRJ website department to jointly develop AI big model related businesses."
-#~ msgstr ""
 
 #: src/pages/resume.tsx:245
 msgid "Responsible for the development of the Service Bench public platform component library and basic project maintenance, developing Web Component components based on the Lit framework, serving the entire group's Plugin team; meanwhile, as one of the core developers, participated in the enterprise MCP toolchain project (SC Node MCP, see the 'Project Experience' section)."
@@ -357,10 +249,6 @@ msgstr ""
 msgid "Self Evaluation"
 msgstr ""
 
-#: src/pages/resume.tsx:239
-#~ msgid "Shenzhen New Land Securities Investment Consulting Co., Ltd"
-#~ msgstr ""
-
 #: src/pages/resume.tsx:254
 msgid "Shenzhen New Land Securities Investment Consulting Co., Ltd."
 msgstr ""
@@ -377,37 +265,21 @@ msgstr ""
 msgid "Tech stack: Python · DeepSeek · lark-oapi · WebSocket · Git · Process daemon"
 msgstr ""
 
-#: src/pages/resume.tsx:186
-#~ msgid "Tencent Computer Systems Co., Ltd"
-#~ msgstr ""
-
 #: src/pages/resume.tsx:306
 msgid "Tencent Computer Systems Co., Ltd. (Internship)"
 msgstr ""
-
-#: src/pages/resume.tsx:143
-#~ msgid "The Anxin Sign project is a web PC+app embedded H5 project, implemented through webpack+react+antd ui+antd mobile ui. The main function is to enable users to sign contracts with the company. A large number of contracts need to be signed online, and SMS can be sent through the company's backend system. Users can access the relevant links to sign contracts when they see the SMS, and it is compatible with the PC end. The final result was successfully launched and received recognition from the product manager and leadership, helping the company solve the tedious work of signing contracts with customers."
-#~ msgstr ""
-
-#: src/pages/resume.tsx:133
-#~ msgid "The interface for the large model process orchestration is a PC project, implemented using vite+vue3+ts+sass+vue flow+mit+element plus UI. The main function is to restore several commonly used nodes in the process arrangement of the official website of Coze (button), such as large model nodes, knowledge base nodes, text nodes, etc., which are completely different from the Coze technology stack (Coze uses technologies such as react+semi design+react flow). The open source address of this project is https://github.com/wxh4321/coze-flow-test The final effect restores most of the interface details. By writing this project, it can be seen that the Coze team has an ultimate pursuit of details, with various complex and detailed interface interactions. The overall architecture of this project and the encapsulation of components are sufficient to meet the expansion of other process orchestration nodes."
-#~ msgstr ""
 
 #: src/pages/resume.tsx:199
 msgid "The internal backend management system of Kyushu Securities, tech stack Umi + React + Antd + TS + Dva. Responsible for pushing article content to the 'Investment Master' App, configuring banner images and landing pages, and implementing dynamic permission assignment and the company's large-screen data visualization dashboard. Connected the data pipeline with the App side, supporting efficient distribution of articles and marketing slots for operations."
 msgstr ""
 
-#: src/pages/resume.tsx:153
-#~ msgid "The Investment Master backend is the backend management system of Kyushu Securities, implemented through umi+react+antd+ts+dva. It is used to push articles to the company's Investment Master app, edit Master articles and related information, dynamically allocate permissions, set user permissions, dynamically configure banner images, landing pages, etc. and achieve functions such as visualizing company backend data and viewing company large screen data dashboards. The final effect is achieved by linking the functions of the Investment Master app, pushing data, and improving the maintainability and user stickiness of the app."
-#~ msgstr ""
-
 #: src/pages/resume.tsx:326
 msgid "Third Prize of the Beijing-Tianjin-Hebei Graduate Information Security Competition"
 msgstr ""
 
-#: src/pages/resume.tsx:199
-#~ msgid "Tianjin Shiqiao International Logistics Co., Ltd"
-#~ msgstr ""
+#: src/pages/resume.tsx:59
+msgid "Tianjin"
+msgstr ""
 
 #: src/pages/resume.tsx:293
 msgid "Tianjin Shiqiao International Logistics Co., Ltd."
@@ -417,10 +289,6 @@ msgstr ""
 msgid "Used the React framework, connected with the React Native development of the company's fuel card/fuel station Android and iOS apps, and was responsible for H5 and PC business function implementation."
 msgstr ""
 
-#: src/pages/resume.tsx:203
-#~ msgid "Using the Reactjs framework, connect with the React Native development of the company’s fuel truck station Android and iOS, and develop website including H5 and PC business function implementation."
-#~ msgstr ""
-
 #: src/pages/resume.tsx:207
 msgid "Web PC + App embedded H5, tech stack Webpack + React + Antd + Antd Mobile. Solves the pain point of the cumbersome contract signing process between the company and its customers: the back office initiates a contract → SMS reaches the user → the user visits the H5 link to sign online → data is returned and archived, compatible with both PC and mobile. After its smooth launch it was recognized by the product and business sides, significantly reducing the labor and time cost of contract signing."
 msgstr ""
@@ -429,10 +297,6 @@ msgstr ""
 msgid "Webkit Component Library Development"
 msgstr ""
 
-#: src/pages/resume.tsx:177
-#~ msgid "Work and internship experience"
-#~ msgstr ""
-
 #: src/pages/resume.tsx:230
 msgid "Work and Internship Experience"
 msgstr ""
@@ -440,10 +304,6 @@ msgstr ""
 #: src/pages/resume.tsx:188
 msgid "Workflow Project (coze-flow-test)"
 msgstr ""
-
-#: src/pages/resume.tsx:31
-#~ msgid "XIN HONG WANG"
-#~ msgstr ""
 
 #: src/pages/resume.tsx:34
 msgid "XINHONG WANG"
