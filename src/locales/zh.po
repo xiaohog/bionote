@@ -111,11 +111,11 @@ msgstr "企业级MCP 工具链(SC Node MCP)"
 msgid "Expected Salary:"
 msgstr "期待薪资："
 
-#: src/components/ResumeExportToolbar.tsx:320
+#: src/components/ResumeExportToolbar.tsx:106
 msgid "Export Chinese Resume PDF"
 msgstr "导出中文版 PDF"
 
-#: src/components/ResumeExportToolbar.tsx:326
+#: src/components/ResumeExportToolbar.tsx:112
 msgid "Export English Resume PDF"
 msgstr "导出英文版 PDF"
 

@@ -113,11 +113,11 @@ msgstr ""
 msgid "Expected Salary:"
 msgstr ""
 
-#: src/components/ResumeExportToolbar.tsx:320
+#: src/components/ResumeExportToolbar.tsx:106
 msgid "Export Chinese Resume PDF"
 msgstr ""
 
-#: src/components/ResumeExportToolbar.tsx:326
+#: src/components/ResumeExportToolbar.tsx:112
 msgid "Export English Resume PDF"
 msgstr ""
 
