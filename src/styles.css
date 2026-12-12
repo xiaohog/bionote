@@ -140,6 +140,16 @@ a {
     .layout-locale-switch {
         display: none !important;
     }
+    /* 主人浏览器（Safari/Firefox）实拍：跨页长 article 的开头块（项目注+首条目）被打印引擎错误渲染到末页蓝条之后。
+       收缩跨页触发面：条目级 break-inside: avoid 让分页边界落在条目之间；区块标题防孤行。 */
+    .resume__pro--item {
+        break-inside: avoid;
+        page-break-inside: avoid;
+    }
+    .resume__title {
+        break-after: avoid-page;
+        page-break-after: avoid;
+    }
     .resume__center--main {
         box-shadow: none !important;
     }
