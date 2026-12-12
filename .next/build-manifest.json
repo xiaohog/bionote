@@ -5,8 +5,8 @@
   "devFiles": [],
   "ampDevFiles": [],
   "lowPriorityFiles": [
-    "static/Xs6Qx3XBJ7BVvyOMrEBvE/_buildManifest.js",
-    "static/Xs6Qx3XBJ7BVvyOMrEBvE/_ssgManifest.js"
+    "static/IH3uHwr7m0eB-nomXUe8G/_buildManifest.js",
+    "static/IH3uHwr7m0eB-nomXUe8G/_ssgManifest.js"
   ],
   "rootMainFiles": [],
   "pages": {
@@ -34,7 +34,7 @@
       "static/chunks/framework-63157d71ad419e09.js",
       "static/chunks/main-f5c1172654c89993.js",
       "static/chunks/638-65e45a5f7895f9fd.js",
-      "static/chunks/pages/resume-22bc3be2e4371d47.js"
+      "static/chunks/pages/resume-1c6f3f3a89b32151.js"
     ]
   },
   "ampFirstPages": []

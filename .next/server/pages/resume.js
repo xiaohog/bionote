@@ -176,7 +176,7 @@ function printFnOf(zhPrint, enPrint, locale) {
     for (const u of glued)measure.appendChild(u);
     node.appendChild(measure);
     // 3. 装箱（margin 简单相加的保守估计：宁空勿裁）
-    //    页 1 容量 = 纸高 - 横幅 120；末页容量 = 纸高 - 蓝块 120；中间页 = 纸高
+    //    页 1 容量 = 纸高 - 横幅 120；中间页 = 纸高；末页蓝条为流内元素（紧跟内容尾）
     const outerH = (el)=>{
         const s = getComputedStyle(el);
         return el.getBoundingClientRect().height + parseFloat(s.marginTop || "0") + parseFloat(s.marginBottom || "0");
@@ -184,7 +184,7 @@ function printFnOf(zhPrint, enPrint, locale) {
     const SAFETY = 2;
     const CAP_P1 = A4_HEIGHT_PX - BLUE_BLOCK_H;
     const CAP_MID = A4_HEIGHT_PX;
-    const CAP_LAST = A4_HEIGHT_PX - BLUE_BLOCK_H;
+    const CAP_LAST_CONTENT = A4_HEIGHT_PX - BLUE_BLOCK_H;
     const packed = [
         {
             units: [],
@@ -209,38 +209,75 @@ function printFnOf(zhPrint, enPrint, locale) {
         page.units.push(u);
         used += h;
     }
-    // 末页预留蓝块：末页内容 + 蓝块 > 纸高时，尾部单元逐个移到新页（有界循环）
-    let guard = 0;
-    while(guard++ < 10){
+    // 末页内容 + 蓝块(120) 超页高时，尾部单元移入 named page（保持顺序，有界循环）
+    {
         const last = packed[packed.length - 1];
-        const usedLast = last.units.reduce((a, u)=>a + outerH(u), 0);
-        if (last.units.length <= 1 || usedLast <= CAP_LAST - SAFETY) break;
-        const moved = last.units.pop();
-        packed.push({
-            units: [
-                moved
-            ],
-            cap: CAP_MID
-        });
+        const moved = [];
+        let guard = 0;
+        while(guard++ < 30 && last.units.length > 1 && last.units.reduce((a, u)=>a + outerH(u), 0) > CAP_LAST_CONTENT - SAFETY){
+            moved.unshift(last.units.pop());
+        }
+        if (moved.length) {
+            const movedH = moved.reduce((a, u)=>a + outerH(u), 0);
+            packed.push({
+                units: moved,
+                cap: movedH + BLUE_BLOCK_H
+            });
+        }
     }
-    // 4. 重建节点：每页一个固定高度页块（297mm）+ 左右边距正文容器 + 强制分页；末页加贴底蓝块
+    // 4. 重建节点：
+    //    前 N-1 页：固定高度页块（297mm）+ 左右边距正文容器 + break-after: page
+    //    末页：named page 动态页高 = 内容尾实测 + 蓝块 120，纸到蓝条为止（蓝条紧跟内容尾，无大空白、下方无白边）
+    const lastPage = packed[packed.length - 1];
+    const lastUsed = lastPage.units.reduce((a, u)=>a + outerH(u), 0);
+    const namedH = Math.ceil(lastUsed + BLUE_BLOCK_H + 1) // 1px 余量在容器内，白对白不可见
+    ;
+    console.log("[paginate] pages:", JSON.stringify(packed.map((p)=>({
+            n: p.units.length,
+            cap: Math.round(p.cap),
+            used: Math.round(p.units.reduce((a, u)=>a + outerH(u), 0))
+        }))), "lastUsed:", Math.round(lastUsed), "namedH:", namedH);
     node.innerHTML = "";
+    const injectStyle = (css)=>{
+        const s = doc.createElement("style");
+        s.textContent = css;
+        doc.head.appendChild(s);
+    };
+    if (packed.length > 1) {
+        injectStyle(`@page lastpage { size: 794px ${namedH}px; margin: 0; }`);
+    }
     packed.forEach((page, idx)=>{
         const isLast = idx === packed.length - 1;
         const isP1 = idx === 0;
         const pd = doc.createElement("div");
-        pd.style.cssText = "height:297mm;position:relative;overflow:hidden;box-sizing:border-box;" + (isLast ? "" : "break-after:page;page-break-after:always;");
-        if (isP1 && photo) pd.appendChild(photo);
-        if (isP1 && banner) pd.appendChild(banner);
-        const wrap = doc.createElement("div");
-        const reserve = isP1 || isLast ? BLUE_BLOCK_H : 0;
-        wrap.style.cssText = `margin-left:${M_LEFT}px;margin-right:${M_RIGHT}px;height:calc(297mm - ${reserve}px);overflow:hidden;`;
-        for (const u of page.units)wrap.appendChild(u);
-        pd.appendChild(wrap);
-        if (isLast) {
+        if (isLast && packed.length > 1) {
+            // 末页：named page 动态页高，蓝条在流内紧贴内容尾、贴纸底
+            pd.style.cssText = `height:${namedH}px;page:lastpage;position:relative;box-sizing:border-box;`;
+            if (isP1 && photo) pd.appendChild(photo);
+            if (isP1 && banner) pd.appendChild(banner);
+            const wrap = doc.createElement("div");
+            wrap.style.cssText = `margin-left:${M_LEFT}px;margin-right:${M_RIGHT}px;height:${namedH - BLUE_BLOCK_H}px;overflow:hidden;`;
+            for (const u of page.units)wrap.appendChild(u);
+            pd.appendChild(wrap);
             const strip = doc.createElement("div");
-            strip.style.cssText = `position:absolute;left:0;bottom:0;width:100%;height:${BLUE_BLOCK_H}px;background:#86abbe;`;
+            strip.style.cssText = `width:100%;height:${BLUE_BLOCK_H}px;background:#86abbe;`;
             pd.appendChild(strip);
+        } else {
+            // 常规页：固定 A4 高，break-after 强制分页
+            pd.style.cssText = "height:297mm;position:relative;overflow:hidden;box-sizing:border-box;" + (isLast ? "" : "break-after:page;page-break-after:always;");
+            if (isP1 && photo) pd.appendChild(photo);
+            if (isP1 && banner) pd.appendChild(banner);
+            const wrap = doc.createElement("div");
+            const reserve = isP1 ? BLUE_BLOCK_H : 0;
+            wrap.style.cssText = `margin-left:${M_LEFT}px;margin-right:${M_RIGHT}px;height:calc(297mm - ${reserve}px);overflow:hidden;`;
+            for (const u of page.units)wrap.appendChild(u);
+            pd.appendChild(wrap);
+            if (isLast) {
+                // 单页退化场景（全部内容不满一页）：蓝条流内紧贴内容尾
+                const strip = doc.createElement("div");
+                strip.style.cssText = `width:100%;height:${BLUE_BLOCK_H}px;background:#86abbe;`;
+                pd.appendChild(strip);
+            }
         }
         node.appendChild(pd);
     });
