@@ -150,6 +150,12 @@ a {
         break-after: avoid-page;
         page-break-after: avoid;
     }
+    /* 蓝条禁止跨页拆分：Firefox 会把 120px 蓝条在分页处擎半（上页画一段、下页画一段，
+       后续内容还会插进两段之间——主人 ZH PDF p3/p4 实拍）。avoid 系规则 Firefox 对块本身生效 */
+    .resume__footer--screen {
+        break-inside: avoid;
+        page-break-inside: avoid;
+    }
     .resume__center--main {
         box-shadow: none !important;
     }

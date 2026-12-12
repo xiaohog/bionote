@@ -154,11 +154,13 @@ function ResumeExportToolbar({ pageRef }) {
     }, []);
     const printZh = (0,react_to_print__WEBPACK_IMPORTED_MODULE_2__.useReactToPrint)({
         documentTitle: EXPORT_FILE_TITLES.zh,
-        pageStyle: PRINT_PAGE_STYLE
+        pageStyle: PRINT_PAGE_STYLE,
+        preserveAfterPrint: true
     });
     const printEn = (0,react_to_print__WEBPACK_IMPORTED_MODULE_2__.useReactToPrint)({
         documentTitle: EXPORT_FILE_TITLES.en,
-        pageStyle: PRINT_PAGE_STYLE
+        pageStyle: PRINT_PAGE_STYLE,
+        preserveAfterPrint: true
     });
     const currentLocale = router.locale === "zh" ? "zh" : "en";
     /** 取目标语言的简历 A4 节点：当前语言直接取页面上渲染的节点，对侧语言取预载 iframe 里的节点 */ const resolvePrintNode = (locale)=>{
@@ -177,7 +179,8 @@ function ResumeExportToolbar({ pageRef }) {
         }
         // 字体加载完成后再打印：react-to-print 只等 img/video/stylesheet，不等 document.fonts.ready，
         // 字体晚到会改变文本宽度、推移分页点（分页断点漂移）。取节点所属文档的字体集（对侧语言节点在预载 iframe 里）
-        const fontsReady = node.ownerDocument?.fonts?.ready ?? Promise.resolve();
+        const doc = node.ownerDocument;
+        const fontsReady = doc && doc.fonts && doc.fonts.ready ? doc.fonts.ready : Promise.resolve();
         fontsReady.catch(()=>undefined).then(()=>{
             printFnOf(printZh, printEn, locale)(()=>node);
         });
@@ -429,7 +432,7 @@ function Resume() {
                             className: "px-14",
                             children: [
                                 /*#__PURE__*/ (0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("article", {
-                                    className: "mb-8",
+                                    className: "mb-8 break-inside-avoid page-break-inside-avoid",
                                     children: [
                                         /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("div", {
                                             className: "resume__title",
@@ -493,7 +496,7 @@ function Resume() {
                                     ]
                                 }),
                                 /*#__PURE__*/ (0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("article", {
-                                    className: "mb-8",
+                                    className: "mb-8 break-inside-avoid page-break-inside-avoid",
                                     children: [
                                         /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("div", {
                                             className: "resume__title",
@@ -919,7 +922,7 @@ function Resume() {
                                     ]
                                 }),
                                 /*#__PURE__*/ (0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("article", {
-                                    className: "mb-8",
+                                    className: "mb-8 break-inside-avoid page-break-inside-avoid",
                                     children: [
                                         /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("div", {
                                             className: "resume__title",
@@ -961,7 +964,7 @@ function Resume() {
                                     ]
                                 }),
                                 /*#__PURE__*/ (0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("article", {
-                                    className: "mb-8",
+                                    className: "mb-8 break-inside-avoid page-break-inside-avoid",
                                     children: [
                                         /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("div", {
                                             className: "resume__title",
@@ -978,7 +981,7 @@ function Resume() {
                                     ]
                                 }),
                                 /*#__PURE__*/ (0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("article", {
-                                    className: "mb-8",
+                                    className: "mb-8 break-inside-avoid page-break-inside-avoid",
                                     children: [
                                         /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("div", {
                                             className: "resume__title",

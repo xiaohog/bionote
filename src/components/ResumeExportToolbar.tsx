@@ -69,10 +69,12 @@ export function ResumeExportToolbar({ pageRef }: { pageRef: RefObject<HTMLDivEle
   const printZh = useReactToPrint({
     documentTitle: EXPORT_FILE_TITLES.zh,
     pageStyle: PRINT_PAGE_STYLE,
+    preserveAfterPrint: true,
   })
   const printEn = useReactToPrint({
     documentTitle: EXPORT_FILE_TITLES.en,
     pageStyle: PRINT_PAGE_STYLE,
+    preserveAfterPrint: true,
   })
 
   const currentLocale: ResumeLocale = router.locale === "zh" ? "zh" : "en"
@@ -95,7 +97,9 @@ export function ResumeExportToolbar({ pageRef }: { pageRef: RefObject<HTMLDivEle
     }
     // 字体加载完成后再打印：react-to-print 只等 img/video/stylesheet，不等 document.fonts.ready，
     // 字体晚到会改变文本宽度、推移分页点（分页断点漂移）。取节点所属文档的字体集（对侧语言节点在预载 iframe 里）
-    const fontsReady: Promise<unknown> = node.ownerDocument?.fonts?.ready ?? Promise.resolve()
+    const doc = node.ownerDocument
+    const fontsReady: Promise<unknown> =
+      doc && doc.fonts && doc.fonts.ready ? doc.fonts.ready : Promise.resolve()
     fontsReady
       .catch(() => undefined)
       .then(() => {

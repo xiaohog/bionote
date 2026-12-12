@@ -95,7 +95,7 @@ export default function Resume() {
                     </section>
                 </nav>
                 <main className="px-14">
-                    <article className="mb-8">
+                    <article className="mb-8 break-inside-avoid page-break-inside-avoid">
                         <div className="resume__title">
                             <Trans>Educational Background</Trans>
                         </div>
@@ -114,7 +114,7 @@ export default function Resume() {
                             </div>
                         </div>
                     </article>
-                    <article className="mb-8">
+                    <article className="mb-8 break-inside-avoid page-break-inside-avoid">
                         <div className="resume__title">
                             <Trans>Professional Skills</Trans>
                         </div>
@@ -323,7 +323,7 @@ export default function Resume() {
                             </div>
                         </div>
                     </article>
-                    <article className="mb-8">
+                    <article className="mb-8 break-inside-avoid page-break-inside-avoid">
                         <div className="resume__title">
                             <Trans>Honors and Awards</Trans>
                         </div>
@@ -338,7 +338,7 @@ export default function Resume() {
                             </div>
                         </div>
                     </article>
-                    <article className="mb-8">
+                    <article className="mb-8 break-inside-avoid page-break-inside-avoid">
                         <div className="resume__title">
                             <Trans>Self Evaluation</Trans>
                         </div>
@@ -346,7 +346,7 @@ export default function Resume() {
                             <Trans>Front-end engineering experience across finance, securities and internet industries, with the ability to build a front-end engineering system and component libraries from 0 to 1. In recent years, actively exploring the AI Agent direction, independently designed and implemented a multi-Agent collaboration system, with practical experience in productizing and engineeringizing LLM capabilities. I maintain strong curiosity about new technologies, am good at turning cutting-edge technologies into implementable engineering solutions, have strong stress resistance, and love teamwork.</Trans>
                         </div>
                     </article>
-                    <article className="mb-8">
+                    <article className="mb-8 break-inside-avoid page-break-inside-avoid">
                         <div className="resume__title">
                             <Trans>Interests</Trans>
                         </div>
