@@ -323,7 +323,10 @@ export default function Resume() {
                             </div>
                         </div>
                     </article>
-                    <article className="mb-8 break-inside-avoid page-break-inside-avoid">
+                    {/* zh 打印时奖项荣誉起新页：zh 内容量使末页只剩兴趣爱好一行+蓝条（蓝条吊页顶+大留白），
+                        推奖项过去后末页 = 奖项+兴趣+蓝条，与 en 末页结构（Honors→自评→Interests→蓝条）对齐；
+                        en 分页点天然均衡，不加此规则。改简历内容后若 zh 分页点变化需重新评估 */}
+                    <article className={`mb-8 break-inside-avoid page-break-inside-avoid ${locale === "zh" ? "print:break-before-page" : ""}`}>
                         <div className="resume__title">
                             <Trans>Honors and Awards</Trans>
                         </div>
