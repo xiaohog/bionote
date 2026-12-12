@@ -87,13 +87,20 @@ export function ResumeExportToolbar({ pageRef }: { pageRef: RefObject<HTMLDivEle
 
   const handleExport = (locale: ResumeLocale) => {
     const node = resolvePrintNode(locale)
-    if (node) {
-      printFnOf(printZh, printEn, locale)(() => node)
+    if (!node) {
+      // 对侧语言页面未就绪（iframe 加载失败等），降级：按当前语言导出，保证文件名与内容一致
+      console.warn(`[resume-export] ${RESUME_PATHS[locale]} not ready, fallback to current locale: ${currentLocale}`)
+      printFnOf(printZh, printEn, currentLocale)(() => pageRef.current)
       return
     }
-    // 对侧语言页面未就绪（iframe 加载失败等），降级：按当前语言导出，保证文件名与内容一致
-    console.warn(`[resume-export] ${RESUME_PATHS[locale]} not ready, fallback to current locale: ${currentLocale}`)
-    printFnOf(printZh, printEn, currentLocale)(() => pageRef.current)
+    // 字体加载完成后再打印：react-to-print 只等 img/video/stylesheet，不等 document.fonts.ready，
+    // 字体晚到会改变文本宽度、推移分页点（分页断点漂移）。取节点所属文档的字体集（对侧语言节点在预载 iframe 里）
+    const fontsReady: Promise<unknown> = node.ownerDocument?.fonts?.ready ?? Promise.resolve()
+    fontsReady
+      .catch(() => undefined)
+      .then(() => {
+        printFnOf(printZh, printEn, locale)(() => node)
+      })
   }
 
   return (
