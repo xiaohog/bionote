@@ -1,7 +1,7 @@
 {
   "/_app": "pages/_app.js",
-  "/_error": "pages/_error.js",
   "/api/hello": "pages/api/hello.js",
+  "/_error": "pages/_error.js",
   "/": "pages/index.js",
   "/resume": "pages/resume.js",
   "/_document": "pages/_document.js",
@@ -10,5 +10,8 @@
   "/pseudo/404": "pages/pseudo/404.html",
   "/en/500": "pages/en/500.html",
   "/zh/500": "pages/zh/500.html",
-  "/pseudo/500": "pages/pseudo/500.html"
+  "/pseudo/500": "pages/pseudo/500.html",
+  "/en/test": "pages/en/test.html",
+  "/zh/test": "pages/zh/test.html",
+  "/pseudo/test": "pages/pseudo/test.html"
 }

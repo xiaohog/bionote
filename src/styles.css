@@ -134,11 +134,10 @@ a {
 }
 
 @media print {
-    /* 工具条、预载 iframe、语言切换按钮、屏显底条不进 PDF（导出 PDF 与参考模板一致无页底蓝条） */
+    /* 工具条、预载 iframe、语言切换按钮不进 PDF；屏显底条保留（=导出 PDF 的末页蓝色通栏块，紧跟内容尾） */
     .resume-toolbar,
     .resume-export__iframe,
-    .layout-locale-switch,
-    .resume__footer--screen {
+    .layout-locale-switch {
         display: none !important;
     }
     .resume__center--main {
