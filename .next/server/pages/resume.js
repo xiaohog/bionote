@@ -128,10 +128,15 @@ var __webpack_async_dependencies__ = __webpack_handle_async_dependencies__([reac
 `;
 const A4_HEIGHT_PX = 297 * 96 / 25.4 // A4 纸高 297mm → CSS px（与 Chrome 分页一致）
 ;
-const BLUE_BLOCK_H = 120 // 页底蓝色通栏块高度（主人拍板：与顶部横幅同高同色）
+const BLUE_BLOCK_H = 120 // 页底蓝色通栏块高度（主人拍板：与顶部横幅同高同色，仅末页）
 ;
-// 每页内容区容量 = 纸高 - 蓝块
-const CONTENT_CAP = A4_HEIGHT_PX - BLUE_BLOCK_H;
+// 左右边距：参考 2026 模板 PIL 实测（左 ≈33px / 右 ≈18px），仅正文内容区留边，横幅与蓝块通栏
+const M_LEFT = 33;
+const M_RIGHT = 18;
+const CONTENT_W = 794 - M_LEFT - M_RIGHT // 正文内容区宽 743px
+;
+// 单元下钻阈值：保证任一单元 + 末页蓝块必能放入一页（980 + 120 ≤ 1122.52 - 2）
+const UNIT_MAX_H = 980;
 function printFnOf(zhPrint, enPrint, locale) {
     return locale === "zh" ? zhPrint : enPrint;
 }
@@ -140,16 +145,18 @@ function printFnOf(zhPrint, enPrint, locale) {
  * 每页块底部绝对定位 120px 蓝色通栏块（贴纸底，与分页容差无关），
  * 页块之间用 break-after: page 强制分页。只操作打印窗口内的克隆节点，屏幕 DOM 不受影响。
  */ const paginateForPrint = (node)=>{
-    // 1. 收集流内内容单元：块高超过单页内容区时递归下钻到子块
+    const doc = node.ownerDocument;
+    // 1. 收集流内内容单元：块高超过阈值时递归下钻到子块；横幅/照片/屏显底条单独处理
     const collectUnits = (parent, acc)=>{
         for (const child of Array.from(parent.children)){
-            // 照片（绝对定位，单独固定在第 1 页顶部）与屏显底条不作为流内容单元收集
-            if (child.classList.contains("resume__footer--screen") || child.classList.contains("resume__img--photo")) continue;
+            if (child.classList.contains("resume__footer--screen") || child.classList.contains("resume__img--photo") || child.tagName === "HEADER" && child.classList.contains("bg-resume-blue")) continue;
             const h = child.getBoundingClientRect().height;
-            if (h > CONTENT_CAP && child.children.length > 0) collectUnits(child, acc);
+            if (h > UNIT_MAX_H && child.children.length > 0) collectUnits(child, acc);
             else acc.push(child);
         }
     };
+    const banner = node.querySelector("header.bg-resume-blue");
+    const photo = node.querySelector(".resume__img--photo");
     const units = [];
     collectUnits(node, units);
     // 标题不孤行：标题与其后第一个内容块绑定同页
@@ -163,39 +170,80 @@ function printFnOf(zhPrint, enPrint, locale) {
             glued.push(u);
         }
     }
-    // 2. 装箱（margin 简单相加的保守估计：宁空勿裁）
+    // 2. 测量：单元迁入正文宽（743px）的测量容器，按导出真实宽度实测外高
+    const measure = doc.createElement("div");
+    measure.style.cssText = `width:${CONTENT_W}px;`;
+    for (const u of glued)measure.appendChild(u);
+    node.appendChild(measure);
+    // 3. 装箱（margin 简单相加的保守估计：宁空勿裁）
+    //    页 1 容量 = 纸高 - 横幅 120；末页容量 = 纸高 - 蓝块 120；中间页 = 纸高
     const outerH = (el)=>{
         const s = getComputedStyle(el);
         return el.getBoundingClientRect().height + parseFloat(s.marginTop || "0") + parseFloat(s.marginBottom || "0");
     };
-    const packed = [];
-    let cur = [];
+    const SAFETY = 2;
+    const CAP_P1 = A4_HEIGHT_PX - BLUE_BLOCK_H;
+    const CAP_MID = A4_HEIGHT_PX;
+    const CAP_LAST = A4_HEIGHT_PX - BLUE_BLOCK_H;
+    const packed = [
+        {
+            units: [],
+            cap: CAP_P1
+        }
+    ];
     let used = 0;
     for(let i = 0; i < glued.length; i++){
         const u = glued[i];
         const h = outerH(u);
         const isTitle = u.classList.contains("resume__title");
         const groupH = isTitle && i + 1 < glued.length ? h + outerH(glued[i + 1]) : h;
-        if (used + groupH > CONTENT_CAP - 2 && cur.length > 0) {
-            packed.push(cur);
-            cur = [];
+        let page = packed[packed.length - 1];
+        if (used + groupH > page.cap - SAFETY && page.units.length > 0) {
+            page = {
+                units: [],
+                cap: CAP_MID
+            };
+            packed.push(page);
             used = 0;
         }
-        cur.push(u);
+        page.units.push(u);
         used += h;
     }
-    if (cur.length > 0) packed.push(cur);
-    // 3. 重建节点：每页一个固定高度页块 + 底部绝对定位蓝块 + 强制分页
-    const photo = node.querySelector(".resume__img--photo");
-    const parts = [];
-    packed.forEach((unitsInPage, idx)=>{
+    // 末页预留蓝块：末页内容 + 蓝块 > 纸高时，尾部单元逐个移到新页（有界循环）
+    let guard = 0;
+    while(guard++ < 10){
+        const last = packed[packed.length - 1];
+        const usedLast = last.units.reduce((a, u)=>a + outerH(u), 0);
+        if (last.units.length <= 1 || usedLast <= CAP_LAST - SAFETY) break;
+        const moved = last.units.pop();
+        packed.push({
+            units: [
+                moved
+            ],
+            cap: CAP_MID
+        });
+    }
+    // 4. 重建节点：每页一个固定高度页块（297mm）+ 左右边距正文容器 + 强制分页；末页加贴底蓝块
+    node.innerHTML = "";
+    packed.forEach((page, idx)=>{
         const isLast = idx === packed.length - 1;
-        const strip = `<div style="position:absolute;left:0;bottom:0;width:100%;height:${BLUE_BLOCK_H}px;background:#86abbe;"></div>`;
-        const inner = unitsInPage.map((u)=>u.outerHTML).join("");
-        const photoHtml = idx === 0 && photo ? photo.outerHTML : "";
-        parts.push(`<div style="height:297mm;position:relative;overflow:hidden;box-sizing:border-box;break-after:${isLast ? "auto" : "page"};page-break-after:${isLast ? "auto" : "always"};">${photoHtml}${strip}${inner}</div>`);
+        const isP1 = idx === 0;
+        const pd = doc.createElement("div");
+        pd.style.cssText = "height:297mm;position:relative;overflow:hidden;box-sizing:border-box;" + (isLast ? "" : "break-after:page;page-break-after:always;");
+        if (isP1 && photo) pd.appendChild(photo);
+        if (isP1 && banner) pd.appendChild(banner);
+        const wrap = doc.createElement("div");
+        const reserve = isP1 || isLast ? BLUE_BLOCK_H : 0;
+        wrap.style.cssText = `margin-left:${M_LEFT}px;margin-right:${M_RIGHT}px;height:calc(297mm - ${reserve}px);overflow:hidden;`;
+        for (const u of page.units)wrap.appendChild(u);
+        pd.appendChild(wrap);
+        if (isLast) {
+            const strip = doc.createElement("div");
+            strip.style.cssText = `position:absolute;left:0;bottom:0;width:100%;height:${BLUE_BLOCK_H}px;background:#86abbe;`;
+            pd.appendChild(strip);
+        }
+        node.appendChild(pd);
     });
-    node.innerHTML = parts.join("");
 };
 const makeCustomPrint = (documentTitle)=>(printIframe)=>{
         const doc = printIframe.contentDocument;
