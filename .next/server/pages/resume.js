@@ -136,7 +136,7 @@ var __webpack_async_dependencies__ = __webpack_handle_async_dependencies__([reac
         }
     }
 `;
-const A4_HEIGHT_PX = (/* unused pure expression or super */ null && (297 * 96 / 25.4)) // A4 纸高 297mm → CSS px（与 Chrome 分页一致）
+const A4_HEIGHT_PX = 297 * 96 / 25.4 // A4 纸高 297mm → CSS px（与 Chrome 分页一致）
 ;
 const BLUE_BLOCK_H = 120 // 页底蓝色通栏块高度（主人拍板：与顶部横幅同高同色，仅末页）
 ;
@@ -151,17 +151,196 @@ function printFnOf(zhPrint, enPrint, locale) {
     return locale === "zh" ? zhPrint : enPrint;
 }
 /**
- * 打印分页手术：把简历内容按实测高度装入固定高度（297mm）的页块——
- * 每页块底部绝对定位 120px 蓝色通栏块（贴纸底，与分页容差无关），
- * 页块之间用 break-after: page 强制分页。只操作打印窗口内的克隆节点，屏幕 DOM 不受影响。
- */ /**
- * 打印导出走标准 react-to-print 流程（无 DOM 手术、无 named page）：
- * - 打印布局宽度由 PRINT_PAGE_STYLE 锁定 794px（与 @page 纸宽一致），视口宽度不影响导出
- * - 蓝色通栏块（120px）为文档末尾的流内元素，打印时紧跟内容尾（与主人认可过的网页版观感一致）
- * - 下方自然留白到纸边（全 A4 统一，跨浏览器/视口/字体环境 100% 稳定）
- * 历史方案（named page 动态页高 + DOM 分页手术）依赖打印环境实测高度装箱，
- * 跨环境渲染不一致（主人实机 Honors 条目切坏 + 蓝条不满幅），已弃用（见 git 历史 e3cdcce）。
- */ function ResumeExportToolbar({ pageRef }) {
+ * 打印导出：named page 末页方案（主人拍板方案一，跨环境加固版）。
+ *
+ * 分页手术：内容按实测高度装箱进固定 297mm 页块（break-after: page 强制分页）；
+ * 末页 = named page（@page lastpage 动态页高 = 内容尾实测 + 蓝块 120 + 余量），
+ * 纸到蓝条为止；蓝条流内紧跟内容尾（零间隙）；蓝块宽度由 CSS 结构保证
+ * （width:100% 相对页块根，页块宽度由 PRINT_PAGE_STYLE 锁定 794px，与视口无关）。
+ *
+ * 跨环境加固：
+ * - 装箱保守化：margin 相加估计 + SAFETY 余量，宁多留白不切坏块
+ * - 防孤盒：named page 内容 < 160px 时从上一页匀入内容块（避免末条目孤立漂浮）
+ * - 降级路径：环境不支持 named page 时，末页页块按普通块渲染在 A4 流内
+ *   （蓝条贴其底部、下方自然留白）——退化为主人认可的 B-a 观感，不出错
+ * 历史教训：打印分页绝不做依赖精确实测的裁切——本方案只在「整块搬移」层面装箱，
+ * 不切割任何块；实测仅用于决策「块放哪一页」，实际渲染由浏览器自行完成。
+ */ const MIN_NAMED_CONTENT = 160 // 防孤盒：named page 至少携带的内容量（px）
+;
+/**
+ * 打印分页手术：内容按实测高度装箱进固定高度（297mm）页块（break-after: page 强制分页）；
+ * 末页 = named page（@page lastpage 动态页高 = 内容尾 + 蓝块 120 + 余量），纸到蓝条为止。
+ * 只操作打印窗口内的克隆节点；装箱仅决策「块放哪一页」（整块搬移，不切割任何块），
+ * 实际渲染由浏览器自行完成——实测值不用于裁切。
+ */ const paginateForPrint = (node)=>{
+    const doc = node.ownerDocument;
+    const collectUnits = (parent, acc)=>{
+        for (const child of Array.from(parent.children)){
+            if (child.classList.contains("resume__footer--screen") || child.classList.contains("resume__img--photo") || child.tagName === "HEADER" && child.classList.contains("bg-resume-blue")) continue;
+            const h = child.getBoundingClientRect().height;
+            if (h > UNIT_MAX_H && child.children.length > 0) collectUnits(child, acc);
+            else acc.push(child);
+        }
+    };
+    const banner = node.querySelector("header.bg-resume-blue");
+    const photo = node.querySelector(".resume__img--photo");
+    const units = [];
+    collectUnits(node, units);
+    // 标题不孤行：标题与其后第一个内容块绑定同页
+    const glued = [];
+    for(let i = 0; i < units.length; i++){
+        const u = units[i];
+        if (u.classList.contains("resume__title") && i + 1 < units.length) {
+            glued.push(u, units[i + 1]);
+            i += 1;
+        } else {
+            glued.push(u);
+        }
+    }
+    // 测量：单元迁入正文宽（743px）的测量容器，按导出真实宽度实测外高
+    const measure = doc.createElement("div");
+    measure.style.cssText = `width:${CONTENT_W}px;`;
+    for (const u of glued)measure.appendChild(u);
+    node.appendChild(measure);
+    const outerH = (el)=>{
+        const s = getComputedStyle(el);
+        return el.getBoundingClientRect().height + parseFloat(s.marginTop || "0") + parseFloat(s.marginBottom || "0");
+    };
+    const SAFETY = 8 // 装箱安全余量：宁多留白不切坏块（跨环境加固，原 2 → 8）
+    ;
+    const CAP_P1 = A4_HEIGHT_PX - BLUE_BLOCK_H;
+    const CAP_MID = A4_HEIGHT_PX;
+    const CAP_LAST_CONTENT = A4_HEIGHT_PX - BLUE_BLOCK_H;
+    const packed = [
+        {
+            units: [],
+            cap: CAP_P1
+        }
+    ];
+    let used = 0;
+    for(let i = 0; i < glued.length; i++){
+        const u = glued[i];
+        const h = outerH(u);
+        const isTitle = u.classList.contains("resume__title");
+        const groupH = isTitle && i + 1 < glued.length ? h + outerH(glued[i + 1]) : h;
+        let page = packed[packed.length - 1];
+        if (used + groupH > page.cap - SAFETY && page.units.length > 0) {
+            page = {
+                units: [],
+                cap: CAP_MID
+            };
+            packed.push(page);
+            used = 0;
+        }
+        page.units.push(u);
+        used += h;
+    }
+    // 末页蓝块预留：末页内容 + 蓝块(120) 超页高时，尾部单元整体移入 named page（保持顺序，有界循环）
+    {
+        const last = packed[packed.length - 1];
+        const moved = [];
+        let guard = 0;
+        while(guard++ < 30 && last.units.length > 1 && last.units.reduce((a, u)=>a + outerH(u), 0) > CAP_LAST_CONTENT - SAFETY){
+            moved.unshift(last.units.pop());
+        }
+        if (moved.length) {
+            const movedH = moved.reduce((a, u)=>a + outerH(u), 0);
+            packed.push({
+                units: moved,
+                cap: movedH + BLUE_BLOCK_H
+            });
+        }
+    }
+    // 防孤盒：named page 内容过少（< MIN_NAMED_CONTENT）时，从上一页匀入内容块，
+    // 使末页携带合理内容量而非孤立漂浮小盒（匀入总量不超过该页容量）
+    {
+        let guard = 0;
+        while(guard++ < 10 && packed.length > 2){
+            const named = packed[packed.length - 1];
+            const prev = packed[packed.length - 2];
+            const namedH = named.units.reduce((a, u)=>a + outerH(u), 0);
+            if (namedH >= MIN_NAMED_CONTENT || prev.units.length <= 1) break;
+            const next = prev.units[prev.units.length - 1];
+            const nextH = outerH(next);
+            if (namedH + nextH > CAP_LAST_CONTENT - SAFETY) break;
+            named.units.unshift(prev.units.pop());
+        }
+    }
+    // 重建：前 N-1 页 = 固定 297mm 页块（break-after: page 强制分页）；
+    // 末页 = named page（动态页高 = 内容尾 + 蓝块 120 + 余量），蓝条流内紧贴内容尾、贴纸底
+    const lastPage = packed[packed.length - 1];
+    const lastUsed = lastPage.units.reduce((a, u)=>a + outerH(u), 0);
+    const namedH = Math.ceil(lastUsed + BLUE_BLOCK_H + 1) // 1px 余量在容器内，白对白不可见
+    ;
+    console.log("[paginate] pages:", JSON.stringify(packed.map((p)=>({
+            n: p.units.length,
+            cap: Math.round(p.cap),
+            used: Math.round(p.units.reduce((a, u)=>a + outerH(u), 0))
+        }))), "lastUsed:", Math.round(lastUsed), "namedH:", namedH);
+    node.innerHTML = "";
+    const injectStyle = (css)=>{
+        const s = doc.createElement("style");
+        s.textContent = css;
+        doc.head.appendChild(s);
+    };
+    if (packed.length > 1) {
+        injectStyle(`@page lastpage { size: 794px ${namedH}px; margin: 0; }`);
+    }
+    packed.forEach((page, idx)=>{
+        const isLast = idx === packed.length - 1;
+        const isP1 = idx === 0;
+        const pd = doc.createElement("div");
+        if (isLast && packed.length > 1) {
+            // 末页：named page 动态页高，蓝条在流内紧贴内容尾、贴纸底
+            pd.style.cssText = `height:${namedH}px;page:lastpage;position:relative;box-sizing:border-box;`;
+            if (isP1 && photo) pd.appendChild(photo);
+            if (isP1 && banner) pd.appendChild(banner);
+            const wrap = doc.createElement("div");
+            wrap.style.cssText = `margin-left:${M_LEFT}px;margin-right:${M_RIGHT}px;height:${namedH - BLUE_BLOCK_H}px;overflow:hidden;`;
+            for (const u of page.units)wrap.appendChild(u);
+            pd.appendChild(wrap);
+            const strip = doc.createElement("div");
+            strip.style.cssText = `width:100%;height:${BLUE_BLOCK_H}px;background:#86abbe;`;
+            pd.appendChild(strip);
+        } else {
+            // 常规页：固定 A4 高，break-after 强制分页
+            pd.style.cssText = "height:297mm;position:relative;overflow:hidden;box-sizing:border-box;" + (isLast ? "" : "break-after:page;page-break-after:always;");
+            if (isP1 && photo) pd.appendChild(photo);
+            if (isP1 && banner) pd.appendChild(banner);
+            const wrap = doc.createElement("div");
+            const reserve = isP1 ? BLUE_BLOCK_H : 0;
+            wrap.style.cssText = `margin-left:${M_LEFT}px;margin-right:${M_RIGHT}px;height:calc(297mm - ${reserve}px);overflow:hidden;`;
+            for (const u of page.units)wrap.appendChild(u);
+            pd.appendChild(wrap);
+            if (isLast) {
+                // 单页退化场景（全部内容不满一页）：蓝条流内紧贴内容尾
+                const strip = doc.createElement("div");
+                strip.style.cssText = `width:100%;height:${BLUE_BLOCK_H}px;background:#86abbe;`;
+                pd.appendChild(strip);
+            }
+        }
+        node.appendChild(pd);
+    });
+};
+const makeCustomPrint = (documentTitle)=>(printIframe)=>{
+        const doc = printIframe.contentDocument;
+        const win = printIframe.contentWindow;
+        const node = doc?.querySelector("[data-resume-page]");
+        if (!doc || !win || !node) {
+            win?.print();
+            return Promise.resolve();
+        }
+        doc.title = documentTitle;
+        try {
+            paginateForPrint(node);
+        } catch (e) {
+            // 分页手术失败时回退自然流式打印（保证可用性）
+            console.error("[resume-export] pagination failed, fallback to natural flow", e);
+        }
+        win.print();
+        return Promise.resolve();
+    };
+function ResumeExportToolbar({ pageRef }) {
     const router = (0,next_router__WEBPACK_IMPORTED_MODULE_3__.useRouter)();
     const [isTopWindow, setIsTopWindow] = (0,react__WEBPACK_IMPORTED_MODULE_1__.useState)(false);
     const zhIframeRef = (0,react__WEBPACK_IMPORTED_MODULE_1__.useRef)(null);
@@ -176,11 +355,13 @@ function printFnOf(zhPrint, enPrint, locale) {
     }, []);
     const printZh = (0,react_to_print__WEBPACK_IMPORTED_MODULE_2__.useReactToPrint)({
         documentTitle: EXPORT_FILE_TITLES.zh,
-        pageStyle: PRINT_PAGE_STYLE
+        pageStyle: PRINT_PAGE_STYLE,
+        print: makeCustomPrint(EXPORT_FILE_TITLES.zh)
     });
     const printEn = (0,react_to_print__WEBPACK_IMPORTED_MODULE_2__.useReactToPrint)({
         documentTitle: EXPORT_FILE_TITLES.en,
-        pageStyle: PRINT_PAGE_STYLE
+        pageStyle: PRINT_PAGE_STYLE,
+        print: makeCustomPrint(EXPORT_FILE_TITLES.en)
     });
     const currentLocale = router.locale === "zh" ? "zh" : "en";
     /** 取目标语言的简历 A4 节点：当前语言直接取页面上渲染的节点，对侧语言取预载 iframe 里的节点 */ const resolvePrintNode = (locale)=>{
