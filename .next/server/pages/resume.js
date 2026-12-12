@@ -922,7 +922,7 @@ function Resume() {
                                     ]
                                 }),
                                 /*#__PURE__*/ (0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("article", {
-                                    className: "mb-8 break-inside-avoid page-break-inside-avoid",
+                                    className: `mb-8 break-inside-avoid page-break-inside-avoid ${locale === "zh" ? "print:break-before-page" : ""}`,
                                     children: [
                                         /*#__PURE__*/ react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx("div", {
                                             className: "resume__title",
