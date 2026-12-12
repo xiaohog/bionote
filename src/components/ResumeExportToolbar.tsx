@@ -65,171 +65,14 @@ function printFnOf(
  * 每页块底部绝对定位 120px 蓝色通栏块（贴纸底，与分页容差无关），
  * 页块之间用 break-after: page 强制分页。只操作打印窗口内的克隆节点，屏幕 DOM 不受影响。
  */
-const paginateForPrint = (node: Element) => {
-  const doc = node.ownerDocument
-  // 1. 收集流内内容单元：块高超过阈值时递归下钻到子块；横幅/照片/屏显底条单独处理
-  const collectUnits = (parent: Element, acc: Element[]): void => {
-    for (const child of Array.from(parent.children)) {
-      if (
-        child.classList.contains("resume__footer--screen") ||
-        child.classList.contains("resume__img--photo") ||
-        (child.tagName === "HEADER" && child.classList.contains("bg-resume-blue"))
-      )
-        continue
-      const h = child.getBoundingClientRect().height
-      if (h > UNIT_MAX_H && child.children.length > 0) collectUnits(child, acc)
-      else acc.push(child)
-    }
-  }
-  const banner = node.querySelector("header.bg-resume-blue")
-  const photo = node.querySelector(".resume__img--photo")
-  const units: Element[] = []
-  collectUnits(node, units)
-  // 标题不孤行：标题与其后第一个内容块绑定同页
-  const glued: Element[] = []
-  for (let i = 0; i < units.length; i++) {
-    const u = units[i]
-    if (u.classList.contains("resume__title") && i + 1 < units.length) {
-      glued.push(u, units[i + 1])
-      i += 1
-    } else {
-      glued.push(u)
-    }
-  }
-
-  // 2. 测量：单元迁入正文宽（743px）的测量容器，按导出真实宽度实测外高
-  const measure = doc.createElement("div")
-  measure.style.cssText = `width:${CONTENT_W}px;`
-  for (const u of glued) measure.appendChild(u)
-  node.appendChild(measure)
-
-  // 3. 装箱（margin 简单相加的保守估计：宁空勿裁）
-  //    页 1 容量 = 纸高 - 横幅 120；中间页 = 纸高；末页蓝条为流内元素（紧跟内容尾）
-  const outerH = (el: Element) => {
-    const s = getComputedStyle(el)
-    return (
-      el.getBoundingClientRect().height +
-      parseFloat(s.marginTop || "0") +
-      parseFloat(s.marginBottom || "0")
-    )
-  }
-  const SAFETY = 2
-  const CAP_P1 = A4_HEIGHT_PX - BLUE_BLOCK_H
-  const CAP_MID = A4_HEIGHT_PX
-  const CAP_LAST_CONTENT = A4_HEIGHT_PX - BLUE_BLOCK_H
-  const packed: { units: Element[]; cap: number }[] = [{ units: [], cap: CAP_P1 }]
-  let used = 0
-  for (let i = 0; i < glued.length; i++) {
-    const u = glued[i]
-    const h = outerH(u)
-    const isTitle = u.classList.contains("resume__title")
-    const groupH = isTitle && i + 1 < glued.length ? h + outerH(glued[i + 1]) : h
-    let page = packed[packed.length - 1]
-    if (used + groupH > page.cap - SAFETY && page.units.length > 0) {
-      page = { units: [], cap: CAP_MID }
-      packed.push(page)
-      used = 0
-    }
-    page.units.push(u)
-    used += h
-  }
-  // 末页内容 + 蓝块(120) 超页高时，尾部单元移入 named page（保持顺序，有界循环）
-  {
-    const last = packed[packed.length - 1]
-    const moved: Element[] = []
-    let guard = 0
-    while (
-      guard++ < 30 &&
-      last.units.length > 1 &&
-      last.units.reduce((a, u) => a + outerH(u), 0) > CAP_LAST_CONTENT - SAFETY
-    ) {
-      moved.unshift(last.units.pop()!)
-    }
-    if (moved.length) {
-      const movedH = moved.reduce((a, u) => a + outerH(u), 0)
-      packed.push({ units: moved, cap: movedH + BLUE_BLOCK_H })
-    }
-  }
-
-  // 4. 重建节点：
-  //    前 N-1 页：固定高度页块（297mm）+ 左右边距正文容器 + break-after: page
-  //    末页：named page 动态页高 = 内容尾实测 + 蓝块 120，纸到蓝条为止（蓝条紧跟内容尾，无大空白、下方无白边）
-  const lastPage = packed[packed.length - 1]
-  const lastUsed = lastPage.units.reduce((a, u) => a + outerH(u), 0)
-  const namedH = Math.ceil(lastUsed + BLUE_BLOCK_H + 1) // 1px 余量在容器内，白对白不可见
-  console.log(
-    "[paginate] pages:",
-    JSON.stringify(packed.map(p => ({ n: p.units.length, cap: Math.round(p.cap), used: Math.round(p.units.reduce((a, u) => a + outerH(u), 0)) }))),
-    "lastUsed:", Math.round(lastUsed),
-    "namedH:", namedH,
-  )
-  node.innerHTML = ""
-  const injectStyle = (css: string) => {
-    const s = doc.createElement("style")
-    s.textContent = css
-    doc.head.appendChild(s)
-  }
-  if (packed.length > 1) {
-    injectStyle(`@page lastpage { size: 794px ${namedH}px; margin: 0; }`)
-  }
-  packed.forEach((page, idx) => {
-    const isLast = idx === packed.length - 1
-    const isP1 = idx === 0
-    const pd = doc.createElement("div")
-    if (isLast && packed.length > 1) {
-      // 末页：named page 动态页高，蓝条在流内紧贴内容尾、贴纸底
-      pd.style.cssText = `height:${namedH}px;page:lastpage;position:relative;box-sizing:border-box;`
-      if (isP1 && photo) pd.appendChild(photo)
-      if (isP1 && banner) pd.appendChild(banner)
-      const wrap = doc.createElement("div")
-      wrap.style.cssText = `margin-left:${M_LEFT}px;margin-right:${M_RIGHT}px;height:${namedH - BLUE_BLOCK_H}px;overflow:hidden;`
-      for (const u of page.units) wrap.appendChild(u)
-      pd.appendChild(wrap)
-      const strip = doc.createElement("div")
-      strip.style.cssText = `width:100%;height:${BLUE_BLOCK_H}px;background:#86abbe;`
-      pd.appendChild(strip)
-    } else {
-      // 常规页：固定 A4 高，break-after 强制分页
-      pd.style.cssText =
-        "height:297mm;position:relative;overflow:hidden;box-sizing:border-box;" +
-        (isLast ? "" : "break-after:page;page-break-after:always;")
-      if (isP1 && photo) pd.appendChild(photo)
-      if (isP1 && banner) pd.appendChild(banner)
-      const wrap = doc.createElement("div")
-      const reserve = isP1 ? BLUE_BLOCK_H : 0
-      wrap.style.cssText = `margin-left:${M_LEFT}px;margin-right:${M_RIGHT}px;height:calc(297mm - ${reserve}px);overflow:hidden;`
-      for (const u of page.units) wrap.appendChild(u)
-      pd.appendChild(wrap)
-      if (isLast) {
-        // 单页退化场景（全部内容不满一页）：蓝条流内紧贴内容尾
-        const strip = doc.createElement("div")
-        strip.style.cssText = `width:100%;height:${BLUE_BLOCK_H}px;background:#86abbe;`
-        pd.appendChild(strip)
-      }
-    }
-    node.appendChild(pd)
-  })
-}
-
-const makeCustomPrint = (documentTitle: string) => (printIframe: HTMLIFrameElement) => {
-  const doc = printIframe.contentDocument
-  const win = printIframe.contentWindow
-  const node = doc?.querySelector("[data-resume-page]")
-  if (!doc || !win || !node) {
-    win?.print()
-    return Promise.resolve()
-  }
-  doc.title = documentTitle
-  try {
-    paginateForPrint(node)
-  } catch (e) {
-    // 分页手术失败时回退自然流式打印（保证可用性）
-    console.error("[resume-export] pagination failed, fallback to natural flow", e)
-  }
-  win.print()
-  return Promise.resolve()
-}
-
+/**
+ * 打印导出走标准 react-to-print 流程（无 DOM 手术、无 named page）：
+ * - 打印布局宽度由 PRINT_PAGE_STYLE 锁定 794px（与 @page 纸宽一致），视口宽度不影响导出
+ * - 蓝色通栏块（120px）为文档末尾的流内元素，打印时紧跟内容尾（与主人认可过的网页版观感一致）
+ * - 下方自然留白到纸边（全 A4 统一，跨浏览器/视口/字体环境 100% 稳定）
+ * 历史方案（named page 动态页高 + DOM 分页手术）依赖打印环境实测高度装箱，
+ * 跨环境渲染不一致（主人实机 Honors 条目切坏 + 蓝条不满幅），已弃用（见 git 历史 e3cdcce）。
+ */
 export function ResumeExportToolbar({ pageRef }: { pageRef: RefObject<HTMLDivElement> }) {
   const router = useRouter()
   const [isTopWindow, setIsTopWindow] = useState(false)
@@ -248,12 +91,10 @@ export function ResumeExportToolbar({ pageRef }: { pageRef: RefObject<HTMLDivEle
   const printZh = useReactToPrint({
     documentTitle: EXPORT_FILE_TITLES.zh,
     pageStyle: PRINT_PAGE_STYLE,
-    print: makeCustomPrint(EXPORT_FILE_TITLES.zh),
   })
   const printEn = useReactToPrint({
     documentTitle: EXPORT_FILE_TITLES.en,
     pageStyle: PRINT_PAGE_STYLE,
-    print: makeCustomPrint(EXPORT_FILE_TITLES.en),
   })
 
   const currentLocale: ResumeLocale = router.locale === "zh" ? "zh" : "en"
