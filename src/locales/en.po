@@ -113,11 +113,11 @@ msgstr "Enterprise MCP Toolchain (SC Node MCP)"
 msgid "Expected Salary:"
 msgstr "Expected Salary:"
 
-#: src/components/ResumeExportToolbar.tsx:106
+#: src/components/ResumeExportToolbar.tsx:113
 msgid "Export Chinese Resume PDF"
 msgstr "Export Chinese Resume PDF"
 
-#: src/components/ResumeExportToolbar.tsx:112
+#: src/components/ResumeExportToolbar.tsx:119
 msgid "Export English Resume PDF"
 msgstr "Export English Resume PDF"
 
