@@ -118,6 +118,16 @@ var __webpack_async_dependencies__ = __webpack_handle_async_dependencies__([reac
         size: A4;
         margin: 0;
     }
+    /* 打印布局宽度锁定 794px：打印 iframe 宽度跟随主窗口视口（可能很窄），
+       不锁定的话整份文档（含末页蓝块）会按视口宽度重排，导致蓝条/内容不满幅 */
+    html, body {
+        width: 794px;
+        margin: 0;
+    }
+    [data-resume-page] {
+        width: 794px !important;
+        max-width: 794px !important;
+    }
     @media print {
         body {
             color-adjust: exact;
