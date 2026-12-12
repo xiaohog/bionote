@@ -3,7 +3,7 @@ exports.id = 172;
 exports.ids = [172];
 exports.modules = {
 
-/***/ 7305:
+/***/ 305:
 /***/ ((__unused_webpack_module, exports) => {
 
 var __webpack_unused_export__;
@@ -46,7 +46,7 @@ function hoist(module, name) {
 
 /***/ }),
 
-/***/ 7153:
+/***/ 153:
 /***/ ((__unused_webpack_module, exports) => {
 
 var __webpack_unused_export__;
@@ -82,7 +82,7 @@ var RouteKind;
 
 /***/ }),
 
-/***/ 6429:
+/***/ 429:
 /***/ ((__unused_webpack_module, exports, __webpack_require__) => {
 
 
@@ -104,7 +104,7 @@ _export(exports, {
         return _default;
     }
 });
-const _routemodule = __webpack_require__(3076);
+const _routemodule = __webpack_require__(76);
 const _node = __webpack_require__(730);
 class PagesAPIRouteModule extends _routemodule.RouteModule {
     /**

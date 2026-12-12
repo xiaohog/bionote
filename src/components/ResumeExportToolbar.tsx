@@ -210,7 +210,7 @@ const paginateForPrint = (node: Element) => {
     const isP1 = idx === 0
     const pd = doc.createElement("div")
     if (isLast && packed.length > 1) {
-      // 末页：named page 动态页高，蓝条在流内紧贴内容尾、贴纸底
+      // 末页：named page 动态页高，蓝条在流内紧贴内容尾；页块高 -2px 防 exact-fit 空白页
       pd.style.cssText = `height:${namedH}px;page:lastpage;position:relative;box-sizing:border-box;`
       if (isP1 && photo) pd.appendChild(photo)
       if (isP1 && banner) pd.appendChild(banner)
@@ -242,6 +242,7 @@ const paginateForPrint = (node: Element) => {
     }
     node.appendChild(pd)
   })
+  return { namedH, pages: packed.length }
 }
 
 const makeCustomPrint = (documentTitle: string) => (printIframe: HTMLIFrameElement) => {
@@ -299,7 +300,33 @@ export function ResumeExportToolbar({ pageRef }: { pageRef: RefObject<HTMLDivEle
     return doc?.querySelector<HTMLElement>("[data-resume-page]") ?? null
   }
 
-  const handleExport = (locale: ResumeLocale) => {
+  /** 服务端 PDF：下载 /api/pdf 产物（渲染在服务端 Chromium，Safari/Firefox/Chrome 行为一致） */
+  const downloadServerPdf = async (locale: ResumeLocale): Promise<boolean> => {
+    try {
+      const resp = await fetch(`/api/pdf?lang=${locale}`, { headers: { Accept: "application/pdf" } })
+      if (!resp.ok) throw new Error(`pdf service ${resp.status}`)
+      const blob = await resp.blob()
+      if (!blob.size) throw new Error("empty pdf")
+      const url = URL.createObjectURL(blob)
+      const a = document.createElement("a")
+      a.href = url
+      a.download = `${EXPORT_FILE_TITLES[locale]}.pdf`
+      document.body.appendChild(a)
+      a.click()
+      a.remove()
+      URL.revokeObjectURL(url)
+      return true
+    } catch (e) {
+      console.warn(`[resume-export] server pdf unavailable (${String(e).slice(0, 120)}), fallback to client print`)
+      return false
+    }
+  }
+
+  const handleExport = async (locale: ResumeLocale) => {
+    // 首选：服务端 PDF（跨浏览器一致）
+    if (await downloadServerPdf(locale)) return
+    // 降级：本机打印流程（named page 加固版；Safari/Firefox 下 named page 可能不生效，
+    // 此时自动退化为全 A4 + 蓝条流内贴内容尾的观感，功能不中断）
     const node = resolvePrintNode(locale)
     if (node) {
       printFnOf(printZh, printEn, locale)(() => node)
@@ -315,13 +342,13 @@ export function ResumeExportToolbar({ pageRef }: { pageRef: RefObject<HTMLDivEle
       <div className="resume-toolbar w-full max-w-[794px] mx-auto flex justify-end items-center gap-3 py-3">
         <button
           className="resume-toolbar__button"
-          onClick={() => handleExport("zh")}
+          onClick={() => void handleExport("zh")}
         >
           <Trans>Export Chinese Resume PDF</Trans>
         </button>
         <button
           className="resume-toolbar__button"
-          onClick={() => handleExport("en")}
+          onClick={() => void handleExport("en")}
         >
           <Trans>Export English Resume PDF</Trans>
         </button>

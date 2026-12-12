@@ -1,0 +1,19 @@
+{
+  "name": "bionote-pdf-service",
+  "version": "1.0.0",
+  "private": true,
+  "description": "bionote 简历 PDF 服务端渲染服务（headless Chromium，输出与浏览器无关）",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "start:dev": "RESUME_BASE=http://localhost:3318 node index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "pdf-lib": "^1.17.1",
+    "puppeteer-core": "^22.6.0"
+  }
+}
